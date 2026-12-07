@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Thurgau: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-06 06:21 UTC, Thurgau: Systematische Sammlung (www.rechtsbuch.tg.ch): 73 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 1 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-07 06:15 UTC, Thurgau: Systematische Sammlung (www.rechtsbuch.tg.ch): 75 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 5 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Thurgau: Systematische Sammlung (www.rechtsbuch.tg.ch)](https://www.rechtsbuch.tg.ch/) | `<act>/` | täglich | 2026-12-06 06:21 UTC | keine Änderung | beobachtet |
+| [Thurgau: Systematische Sammlung (www.rechtsbuch.tg.ch)](https://www.rechtsbuch.tg.ch/) | `<act>/` | täglich | 2026-12-07 06:15 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-07 06:14](checks/2026-12.md#ch-lexwork-thurgau-20261207t061418z) | lexwork-thurgau | 75 | 0 | 0 | 0 | 5 (0) | keine Änderung | — |
 | [2026-12-06 06:20](checks/2026-12.md#ch-lexwork-thurgau-20261206t062005z) | lexwork-thurgau | 73 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
 | [2026-12-05 06:10](checks/2026-12.md#ch-lexwork-thurgau-20261205t061021z) | lexwork-thurgau | 74 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
 | [2026-12-04 06:16](checks/2026-12.md#ch-lexwork-thurgau-20261204t061611z) | lexwork-thurgau | 73 | 0 | 0 | 0 | 3 (0) | keine Änderung | — |
