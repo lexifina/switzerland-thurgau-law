@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Thurgau: systematic collection (www.rechtsbuch.tg.ch) · `switzerland/thurgau/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-07 06:15 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-08 06:17 UTC**.
 - Acts held here: 450; current at the source: 450; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 65 of the 450 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 5 (held here, no longer at the source: 1, in force later: 4); with no reason: 0.
+- Not published: 2 (held here, no longer at the source: 1, in force later: 1); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
