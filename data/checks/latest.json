@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:25:07Z",
+ "generated": "2026-12-10T00:56:11Z",
  "latest": {
   "lexwork-thurgau|switzerland/thurgau/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 450,
     "source_in_scope": 450
    },
-   "check_id": "ch-lexwork-thurgau-20261209T161104Z",
+   "check_id": "ch-lexwork-thurgau-20261210T004129Z",
    "commits": null,
    "corpus": "switzerland/thurgau/acts",
    "error": null,
-   "finished": "2026-12-09T16:12:31Z",
+   "finished": "2026-12-10T00:43:00Z",
    "flags": [],
-   "gap": 2,
+   "gap": 3,
    "note": "www.rechtsbuch.tg.ch: index of 461 acts (461 in force); held 450; 0 in force and in scope not held yet, 10 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 65 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -37,7 +37,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 73,
+   "requests": 75,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "461 entries, 461 in force (www.rechtsbuch.tg.ch)",
    "source": "lexwork-thurgau",
-   "started": "2026-12-09T16:11:04Z",
+   "started": "2026-12-10T00:41:29Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -65,16 +65,14 @@
     "held": 450,
     "method": "each act compared this check (65 of 450: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.rechtsbuch.tg.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "70-q763-annex-188-22.json": 1,
-     "72-q763-annex-187-141.json": 1,
-     "72-q763-annex-187-191.json": 1,
-     "72-q763-annex-188-211.json": 1,
-     "72-q763-annex-188-251.json": 1
+     "72-q763-annex-211-442.json": 1,
+     "72-q763-annex-311-61.json": 1,
+     "72-q763-annex-411-114.json": 1
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": true,
     "swept": 65,
-    "versions_checked": 115,
+    "versions_checked": 151,
     "versions_differ": 0
    }
   }
