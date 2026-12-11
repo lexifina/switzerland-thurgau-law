@@ -1,43 +1,25 @@
 {
- "generated": "2026-12-10T00:56:11Z",
+ "generated": "2026-12-11T15:10:16Z",
  "latest": {
   "lexwork-thurgau|switzerland/thurgau/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 65,
-    "current": 450,
-    "gone": 0,
-    "held": 450,
-    "not_at_source": 1,
-    "out_of_scope": 10,
-    "pending": 0,
-    "repo": 450,
-    "source_in_scope": 450
-   },
-   "check_id": "ch-lexwork-thurgau-20261210T004129Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-thurgau-20261211T150659Z",
    "commits": null,
    "corpus": "switzerland/thurgau/acts",
-   "error": null,
-   "finished": "2026-12-10T00:43:00Z",
+   "error": "RuntimeError: switzerland-thurgau-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:07:01Z",
    "flags": [],
-   "gap": 3,
-   "note": "www.rechtsbuch.tg.ch: index of 461 acts (461 in force); held 450; 0 in force and in scope not held yet, 10 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 65 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 75,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -45,36 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "461 entries, 461 in force (www.rechtsbuch.tg.ch)",
+   "snapshot": null,
    "source": "lexwork-thurgau",
-   "started": "2026-12-10T00:41:29Z",
+   "started": "2026-12-11T15:06:59Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [],
-    "held": 450,
-    "method": "each act compared this check (65 of 450: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.rechtsbuch.tg.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "72-q763-annex-211-442.json": 1,
-     "72-q763-annex-311-61.json": 1,
-     "72-q763-annex-411-114.json": 1
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
-    "ok": true,
-    "swept": 65,
-    "versions_checked": 151,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
