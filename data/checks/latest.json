@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:10:44Z",
+ "generated": "2026-12-16T15:10:57Z",
  "latest": {
   "lexwork-thurgau|switzerland/thurgau/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-thurgau-20261215T150706Z",
+   "check_id": "ch-lexwork-thurgau-20261216T150706Z",
    "commits": null,
    "corpus": "switzerland/thurgau/acts",
    "error": "RuntimeError: switzerland-thurgau-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:07:09Z",
+   "finished": "2026-12-16T15:07:09Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-thurgau",
-   "started": "2026-12-15T15:07:06Z",
+   "started": "2026-12-16T15:07:06Z",
    "unexplained": 0,
    "verify": null
   }
