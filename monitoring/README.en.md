@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Thurgau only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-18 23:39 UTC, Thurgau: systematic collection (www.rechtsbuch.tg.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-19 15:07 UTC, Thurgau: systematic collection (www.rechtsbuch.tg.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,13 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-19 15:07](checks/2026-12.md#ch-lexwork-thurgau-20261219t150724z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 13:47](checks/2026-12.md#ch-lexwork-thurgau-20261219t134736z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 11:07](checks/2026-12.md#ch-lexwork-thurgau-20261219t110705z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 10:07](checks/2026-12.md#ch-lexwork-thurgau-20261219t100700z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 09:07](checks/2026-12.md#ch-lexwork-thurgau-20261219t090703z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 08:08](checks/2026-12.md#ch-lexwork-thurgau-20261219t080806z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 05:30](checks/2026-12.md#ch-lexwork-thurgau-20261219t053048z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-18 23:39](checks/2026-12.md#ch-lexwork-thurgau-20261218t233947z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-18 11:07](checks/2026-12.md#ch-lexwork-thurgau-20261218t110741z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-18 09:07](checks/2026-12.md#ch-lexwork-thurgau-20261218t090703z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
