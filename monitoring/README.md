@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Thurgau: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-20 16:51 UTC, Thurgau: Systematische Sammlung (www.rechtsbuch.tg.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-21 15:07 UTC, Thurgau: Systematische Sammlung (www.rechtsbuch.tg.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:07](checks/2026-12.md#ch-lexwork-thurgau-20261221t150708z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 14:07](checks/2026-12.md#ch-lexwork-thurgau-20261221t140715z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 13:07](checks/2026-12.md#ch-lexwork-thurgau-20261221t130706z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 12:07](checks/2026-12.md#ch-lexwork-thurgau-20261221t120714z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 11:07](checks/2026-12.md#ch-lexwork-thurgau-20261221t110704z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 10:07](checks/2026-12.md#ch-lexwork-thurgau-20261221t100703z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 09:09](checks/2026-12.md#ch-lexwork-thurgau-20261221t090959z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 08:10](checks/2026-12.md#ch-lexwork-thurgau-20261221t081013z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 05:20](checks/2026-12.md#ch-lexwork-thurgau-20261221t052022z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-20 16:51](checks/2026-12.md#ch-lexwork-thurgau-20261220t165121z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-20 12:19](checks/2026-12.md#ch-lexwork-thurgau-20261220t121922z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-20 09:07](checks/2026-12.md#ch-lexwork-thurgau-20261220t090711z) | lexwork-thurgau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
