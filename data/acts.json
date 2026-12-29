@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "101-kv",
-   "path": "101-kv",
+   "path": "1/101-kv",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons Thurgau",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "131-1-gemg",
-   "path": "131-1-gemg",
+   "path": "1/131-1-gemg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gemeinden",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "141-1-kbug",
-   "path": "141-1-kbug",
+   "path": "1/141-1-kbug",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Kantons- und Gemeindebürgerrecht",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "142-15-erg",
-   "path": "142-15-erg",
+   "path": "1/142-15-erg",
    "id": "ABl ABl. 10/2009",
    "eli": null,
    "title": "Gesetz über das Einwohnerregister sowie kantonale Register",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "161-1-stwg",
-   "path": "161-1-stwg",
+   "path": "1/161-1-stwg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Stimm- und Wahlrecht",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "162",
-   "path": "162",
+   "path": "1/162",
    "id": "ABl ABl. 43/1989",
    "eli": null,
    "title": "Gesetz über die Ausübung des Petitionsrechtes",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "170-1-vrg",
-   "path": "170-1-vrg",
+   "path": "1/170-1-vrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verwaltungsrechtspflege",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "170-3-verantwortlichkeitsgesetz",
-   "path": "170-3-verantwortlichkeitsgesetz",
+   "path": "1/170-3-verantwortlichkeitsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verantwortlichkeit",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "170-5",
-   "path": "170-5",
+   "path": "1/170-5",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlichen Bekanntmachungen",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "170-6-offentlichkeitsgesetz-offg",
-   "path": "170-6-offentlichkeitsgesetz-offg",
+   "path": "1/170-6-offentlichkeitsgesetz-offg",
    "id": "ABl 8/2022",
    "eli": null,
    "title": "Gesetz über das Öffentlichkeitsprinzip",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "170-7-tg-dsg",
-   "path": "170-7-tg-dsg",
+   "path": "1/170-7-tg-dsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Datenschutz",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "170-8-statg",
-   "path": "170-8-statg",
+   "path": "1/170-8-statg",
    "id": "ABl 24/2021",
    "eli": null,
    "title": "Gesetz über die öffentliche Statistik",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "176-1-anwg",
-   "path": "176-1-anwg",
+   "path": "1/176-1-anwg",
    "id": null,
    "eli": null,
    "title": "Anwaltsgesetz",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "186-1",
-   "path": "186-1",
+   "path": "1/186-1",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Gesetz über kirchliche Paritätsverhältnisse und Verträge",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "188-22-lkg",
-   "path": "188-22-lkg",
+   "path": "1/188-22-lkg",
    "id": "ABl 11/1970",
    "eli": null,
    "title": "Gesetz der Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "188-23-kgg",
-   "path": "188-23-kgg",
+   "path": "1/188-23-kgg",
    "id": "ABl ABl. 8/1997",
    "eli": null,
    "title": "Gesetz der Katholischen Synode über die katholischen Kirchgemeinden des Kantons Thurgau",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "188-25-fagkl",
-   "path": "188-25-fagkl",
+   "path": "1/188-25-fagkl",
    "id": null,
    "eli": null,
    "title": "Finanzausgleichsgesetz der Katholischen Landeskirche Thurgau",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "210-1-eg-zgb",
-   "path": "210-1-eg-zgb",
+   "path": "2/210-1-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "211-415-tg-bewg",
-   "path": "211-415-tg-bewg",
+   "path": "2/211-415-tg-bewg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "211-441-tg-geoig",
-   "path": "211-441-tg-geoig",
+   "path": "2/211-441-tg-geoig",
    "id": "ABl 27/2011",
    "eli": null,
    "title": "Gesetz über Geoinformation",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "271-1-zsrg",
-   "path": "271-1-zsrg",
+   "path": "2/271-1-zsrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Zivil- und Strafrechtspflege",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "311-1-eg-stgb",
-   "path": "311-1-eg-stgb",
+   "path": "3/311-1-eg-stgb",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Schweizerischen Strafrecht",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "411-11-vg",
-   "path": "411-11-vg",
+   "path": "4/411-11-vg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Volksschule",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "411-61-beitragsgesetz",
-   "path": "411-61-beitragsgesetz",
+   "path": "4/411-61-beitragsgesetz",
    "id": "ABl ABl. 10/2010",
    "eli": null,
    "title": "Gesetz über Beitragsleistungen an die Schulgemeinden",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "413-11-gbm",
-   "path": "413-11-gbm",
+   "path": "4/413-11-gbm",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Berufsbildung und die Mittelschulen (Sekundarstufe II)",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "414-2-tertiarbildungsgesetz",
-   "path": "414-2-tertiarbildungsgesetz",
+   "path": "4/414-2-tertiarbildungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die tertiäre Bildung",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "415-1-sportforderungsgesetz",
-   "path": "415-1-sportforderungsgesetz",
+   "path": "4/415-1-sportforderungsgesetz",
    "id": "ABl 44/2011",
    "eli": null,
    "title": "Gesetz über die Förderung von Sport und Bewegung",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "416-1-stipendiengesetz-stipg",
-   "path": "416-1-stipendiengesetz-stipg",
+   "path": "4/416-1-stipendiengesetz-stipg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Ausbildungsbeiträge",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "432-10-archivg",
-   "path": "432-10-archivg",
+   "path": "4/432-10-archivg",
    "id": "ABl 23/2020",
    "eli": null,
    "title": "Gesetz über Aktenführung und Archivierung",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "442-1-kulturg",
-   "path": "442-1-kulturg",
+   "path": "4/442-1-kulturg",
    "id": "ABl ABl. 23/1993",
    "eli": null,
    "title": "Gesetz über die Kulturförderung und die Kulturpflege",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "450-1-tg-nhg",
-   "path": "450-1-tg-nhg",
+   "path": "4/450-1-tg-nhg",
    "id": null,
    "eli": null,
    "title": "Gesetz zum Schutz und zur Pflege der Natur und der Heimat",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "520-1-eg-bzg",
-   "path": "520-1-eg-bzg",
+   "path": "5/520-1-eg-bzg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "530-1",
-   "path": "530-1",
+   "path": "5/530-1",
    "id": "ABl ABl. 39/2004",
    "eli": null,
    "title": "Gesetz über die Bewältigung von ausserordentlichen Lagen",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "551-1-polg",
-   "path": "551-1-polg",
+   "path": "5/551-1-polg",
    "id": "ABl ABl. 46/2011",
    "eli": null,
    "title": "Polizeigesetz",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "554-11-log",
-   "path": "554-11-log",
+   "path": "5/554-11-log",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Ladenöffnungszeiten",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "554-51-gastg",
-   "path": "554-51-gastg",
+   "path": "5/554-51-gastg",
    "id": null,
    "eli": null,
    "title": "Gastgewerbe- und Alkoholhandelsgesetz",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "611-1-fhg",
-   "path": "611-1-fhg",
+   "path": "6/611-1-fhg",
    "id": "ABl ABl. 25/2011",
    "eli": null,
    "title": "Finanzhaushaltsgesetz",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "613-1-fag",
-   "path": "613-1-fag",
+   "path": "6/613-1-fag",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanzausgleich der Politischen Gemeinden",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "632-1-ggg",
-   "path": "632-1-ggg",
+   "path": "6/632-1-ggg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gebühren und Gemengsteuern der Grundbuchämter und Notariate",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "640-1-stg",
-   "path": "640-1-stg",
+   "path": "6/640-1-stg",
    "id": null,
    "eli": null,
    "title": "Steuergesetz",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "641-2-hundeg",
-   "path": "641-2-hundeg",
+   "path": "6/641-2-hundeg",
    "id": null,
    "eli": null,
    "title": "Hundegesetz",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "641-8-eschg",
-   "path": "641-8-eschg",
+   "path": "6/641-8-eschg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Erbschafts- und Schenkungssteuer",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "690",
-   "path": "690",
+   "path": "6/690",
    "id": "ABl ABl. 2/1975",
    "eli": null,
    "title": "Gesetz über das Salzregal",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "700-pbg",
-   "path": "700-pbg",
+   "path": "7/700-pbg",
    "id": "ABl ABl. 1/2012",
    "eli": null,
    "title": "Planungs- und Baugesetz",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "708-1-feuerschutzgesetz-fsg",
-   "path": "708-1-feuerschutzgesetz-fsg",
+   "path": "7/708-1-feuerschutzgesetz-fsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Feuerschutz",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "710-tg-entg",
-   "path": "710-tg-entg",
+   "path": "7/710-tg-entg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Enteignung",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "720-1-gob",
-   "path": "720-1-gob",
+   "path": "7/720-1-gob",
    "id": "ABl 37/2021",
    "eli": null,
    "title": "Gesetz über das öffentliche Beschaffungswesen",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "721-1-wbsng",
-   "path": "721-1-wbsng",
+   "path": "7/721-1-wbsng",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "721-3",
-   "path": "721-3",
+   "path": "7/721-3",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentliche Zugänglichkeit der Ufer",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "721-8-wng",
-   "path": "721-8-wng",
+   "path": "7/721-8-wng",
    "id": null,
    "eli": null,
    "title": "Wassernutzungsgesetz",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "723-1-ung",
-   "path": "723-1-ung",
+   "path": "7/723-1-ung",
    "id": "ABl 48/2015",
    "eli": null,
    "title": "Gesetz über die Nutzung des Untergrundes",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "725-1-strwg",
-   "path": "725-1-strwg",
+   "path": "7/725-1-strwg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Strassen und Wege",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "731-1-eng",
-   "path": "731-1-eng",
+   "path": "7/731-1-eng",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Energienutzung",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "734-1",
-   "path": "734-1",
+   "path": "7/734-1",
    "id": "ABl 5/2010",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Stromversorgung",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "741-1-svag",
-   "path": "741-1-svag",
+   "path": "7/741-1-svag",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Strassenverkehrsabgaben",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "742-1-fovg",
-   "path": "742-1-fovg",
+   "path": "7/742-1-fovg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des öffentlichen Verkehrs",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "747-2",
-   "path": "747-2",
+   "path": "7/747-2",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Wasserfahrzeugsteuer",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "810-1-gg",
-   "path": "810-1-gg",
+   "path": "8/810-1-gg",
    "id": null,
    "eli": null,
    "title": "Gesundheitsgesetz",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "812-4-gta",
-   "path": "812-4-gta",
+   "path": "8/812-4-gta",
    "id": "ABl ABl. 27/2006",
    "eli": null,
    "title": "Gesetz über Plakatwerbung und Jugendschutz für Tabak und Alkohol",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "812-7-gsbm",
-   "path": "812-7-gsbm",
+   "path": "8/812-7-gsbm",
    "id": "ABl 28/2024",
    "eli": null,
    "title": "Gesetz über den Solidaritätsbeitrag für Betroffene von Medikamententests",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "814-04-abfallgesetz",
-   "path": "814-04-abfallgesetz",
+   "path": "8/814-04-abfallgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Abfallbewirtschaftung",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "814-20-eg-gschg",
-   "path": "814-20-eg-gschg",
+   "path": "8/814-20-eg-gschg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "819-1-vetg",
-   "path": "819-1-vetg",
+   "path": "8/819-1-vetg",
    "id": "ABl 40/2021",
    "eli": null,
    "title": "Gesetz über das Veterinärwesen",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "822-9-rtg",
-   "path": "822-9-rtg",
+   "path": "8/822-9-rtg",
    "id": null,
    "eli": null,
    "title": "Ruhetagsgesetz",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "831-1-eg-ahvg-ivg",
-   "path": "831-1-eg-ahvg-ivg",
+   "path": "8/831-1-eg-ahvg-ivg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "831-2-eg-ahvg-ivg",
-   "path": "831-2-eg-ahvg-ivg",
+   "path": "8/831-2-eg-ahvg-ivg",
    "id": "ABl 44/2025",
    "eli": null,
    "title": "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "831-3",
-   "path": "831-3",
+   "path": "8/831-3",
    "id": "ABl 18/2007",
    "eli": null,
    "title": "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "832-1-tg-kvg",
-   "path": "832-1-tg-kvg",
+   "path": "8/832-1-tg-kvg",
    "id": null,
    "eli": null,
    "title": "Krankenversicherungsgesetz",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "836-1-familienzulagengesetz-tg-famzg",
-   "path": "836-1-familienzulagengesetz-tg-famzg",
+   "path": "8/836-1-familienzulagengesetz-tg-famzg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Familienzulagen",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "836-4-alig",
-   "path": "836-4-alig",
+   "path": "8/836-4-alig",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "837-1-masg",
-   "path": "837-1-masg",
+   "path": "8/837-1-masg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "842-1",
-   "path": "842-1",
+   "path": "8/842-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über Massnahmen zur Förderung des Wohnungsbaues",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "850-1-shg",
-   "path": "850-1-shg",
+   "path": "8/850-1-shg",
    "id": null,
    "eli": null,
    "title": "Sozialhilfegesetz",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "850-2-flembg",
-   "path": "850-2-flembg",
+   "path": "8/850-2-flembg",
    "id": "ABl 34/2024",
    "eli": null,
    "title": "Gesetz über die Finanzierung von Leistungen für erwachsene Menschen mit Behinderung",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "861-1",
-   "path": "861-1",
+   "path": "8/861-1",
    "id": "ABl 33/2004",
    "eli": null,
    "title": "Gesetz über die familienergänzende Kinderbetreuung",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "910-1",
-   "path": "910-1",
+   "path": "9/910-1",
    "id": null,
    "eli": null,
    "title": "Landwirtschaftsgesetz",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "913-1",
-   "path": "913-1",
+   "path": "9/913-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über Flur und Garten",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "913-2-meliorationsgesetz-melg",
-   "path": "913-2-meliorationsgesetz-melg",
+   "path": "9/913-2-meliorationsgesetz-melg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Bodenverbesserungen und landwirtschaftliche Hochbauten",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "921-1-waldg",
-   "path": "921-1-waldg",
+   "path": "9/921-1-waldg",
    "id": null,
    "eli": null,
    "title": "Waldgesetz",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "922-1-jg",
-   "path": "922-1-jg",
+   "path": "9/922-1-jg",
    "id": "ABl ABl. 20/1992; ABl. 38/1992",
    "eli": null,
    "title": "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "923-1-fig",
-   "path": "923-1-fig",
+   "path": "9/923-1-fig",
    "id": null,
    "eli": null,
    "title": "Fischereigesetz",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "935-1-lsg",
-   "path": "935-1-lsg",
+   "path": "9/935-1-lsg",
    "id": "ABl 36/2020",
    "eli": null,
    "title": "Gesetz über den Lotterie- und Sportfonds",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "935-2-ksg",
-   "path": "935-2-ksg",
+   "path": "9/935-2-ksg",
    "id": "ABl 36/2020",
    "eli": null,
    "title": "Kleinspielgesetz",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "951-1-tkb-g",
-   "path": "951-1-tkb-g",
+   "path": "9/951-1-tkb-g",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Thurgauer Kantonalbank",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "954-1-ekt-g",
-   "path": "954-1-ekt-g",
+   "path": "9/954-1-ekt-g",
    "id": "ABl ABl. 18/2000 ABl. 51/2000",
    "eli": null,
    "title": "Gesetz über das Elektrizitätswerk des Kantons Thurgau",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "956-1-gebaudeversicherungsgesetz-gebg",
-   "path": "956-1-gebaudeversicherungsgesetz-gebg",
+   "path": "9/956-1-gebaudeversicherungsgesetz-gebg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gebäudeversicherung",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "112-11-hzv",
-   "path": "112-11-hzv",
+   "path": "1/112-11-hzv",
    "id": "ABl ABl. 20/2019",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Hoheitszeichen",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "131-21",
-   "path": "131-21",
+   "path": "1/131-21",
    "id": "ABl 17/2013",
    "eli": null,
    "title": "Verordnung über das Rechnungswesen der Gemeinden",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "141-11-kbuv",
-   "path": "141-11-kbuv",
+   "path": "1/141-11-kbuv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über das Kantons- und Gemeindebürgerrecht",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "142-151-erv",
-   "path": "142-151-erv",
+   "path": "1/142-151-erv",
    "id": null,
    "eli": null,
    "title": "Einwohnerregisterverordnung",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "142-211",
-   "path": "142-211",
+   "path": "1/142-211",
    "id": "ABl ABl. 37/2009",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Ausländer- und Integrationsgesetz, zum Freizügigkeitsabkommen und zum Asylgesetz",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "143-2",
-   "path": "143-2",
+   "path": "1/143-2",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "161-11-stwv",
-   "path": "161-11-stwv",
+   "path": "1/161-11-stwv",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Stimm- und Wahlrecht",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "170-15-ubermittlungsverordnung-veu",
-   "path": "170-15-ubermittlungsverordnung-veu",
+   "path": "1/170-15-ubermittlungsverordnung-veu",
    "id": "ABl 21/2015",
    "eli": null,
    "title": "Verordnung des Regierungsrates betreffend die elektronische Übermittlung im Rahmen von Verwaltungs-, Zivil-, Straf- sowie Schuldbetreibungs- und Konkursverfahren",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "170-21-tg-vlv",
-   "path": "170-21-tg-vlv",
+   "path": "1/170-21-tg-vlv",
    "id": "ABl 11/2017",
    "eli": null,
    "title": "Verordnung des Regierungsrates über das Vernehmlassungsverfahren",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "170-51",
-   "path": "170-51",
+   "path": "1/170-51",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Regierungsrates über Abgabe und Bezug des Thurgauer Rechtsbuches und des Amtsblattes des Kantons Thurgau",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "170-71-datenschutzverordnung-tg-dsv",
-   "path": "170-71-datenschutzverordnung-tg-dsv",
+   "path": "1/170-71-datenschutzverordnung-tg-dsv",
    "id": "ABl ABl. 45/2008",
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Datenschutz",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "171-12",
-   "path": "171-12",
+   "path": "1/171-12",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Reglement des Grossen Rates über das Begnadigungsverfahren",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "172-1-grr",
-   "path": "172-1-grr",
+   "path": "1/172-1-grr",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement des Regierungsrates",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "172-31-itv",
-   "path": "172-31-itv",
+   "path": "1/172-31-itv",
    "id": null,
    "eli": null,
    "title": "Informatikverordnung",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "172-33",
-   "path": "172-33",
+   "path": "1/172-33",
    "id": null,
    "eli": null,
    "title": "Reglement des Regierungsrates für das Personalamt",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "173-12",
-   "path": "173-12",
+   "path": "1/173-12",
    "id": null,
    "eli": null,
    "title": "Verordnung über die personelle Organisation der Bezirksgerichte",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "173-21-vvog",
-   "path": "173-21-vvog",
+   "path": "1/173-21-vvog",
    "id": "ABl 48/2012",
    "eli": null,
    "title": "Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "173-31",
-   "path": "173-31",
+   "path": "1/173-31",
    "id": "ABl 48/2012",
    "eli": null,
    "title": "Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang der Rekurskommission",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "176-11-anwv",
-   "path": "176-11-anwv",
+   "path": "1/176-11-anwv",
    "id": null,
    "eli": null,
    "title": "Anwaltsverordnung",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "176-61",
-   "path": "176-61",
+   "path": "1/176-61",
    "id": "ABl ABl. 37/2009",
    "eli": null,
    "title": "Verordnung des Verwaltungsgerichtes über den Anwaltstarif für Streitigkeiten vor dem Verwaltungsgericht, dem Versicherungsgericht, der Enteignungskommission und den Rekurskommissionen",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "177-22-besoldungsverordnung-besvo",
-   "path": "177-22-besoldungsverordnung-besvo",
+   "path": "1/177-22-besoldungsverordnung-besvo",
    "id": null,
    "eli": null,
    "title": "Verordnung des Grossen Rates über die Besoldung des Staatspersonals",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "177-41-pensionskassenverordnung-pkvo",
-   "path": "177-41-pensionskassenverordnung-pkvo",
+   "path": "1/177-41-pensionskassenverordnung-pkvo",
    "id": "ABl ABl. 16/2005",
    "eli": null,
    "title": "Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrpersonen",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "177-42-pkr",
-   "path": "177-42-pkr",
+   "path": "1/177-42-pkr",
    "id": null,
    "eli": null,
    "title": "Pensionskassenreglement",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "177-112-rsv",
-   "path": "177-112-rsv",
+   "path": "1/177-112-rsv",
    "id": null,
    "eli": null,
    "title": "Rechtsstellungsverordnung",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "177-223-rrv-besvo",
-   "path": "177-223-rrv-besvo",
+   "path": "1/177-223-rrv-besvo",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Besoldungsverordnung",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "177-250-lbv",
-   "path": "177-250-lbv",
+   "path": "1/177-250-lbv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Grossen Rates über die Besoldung der Lehrpersonen",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "186-11",
-   "path": "186-11",
+   "path": "1/186-11",
    "id": "ABl ABl. 34/2005",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über kirchliche Paritätsverhältnisse und Verträge",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "187-13-rechtspflegeverordnung",
-   "path": "187-13-rechtspflegeverordnung",
+   "path": "1/187-13-rechtspflegeverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "187-14",
-   "path": "187-14",
+   "path": "1/187-14",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement der Evangelischen Synode des Kantons Thurgau",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "187-22",
-   "path": "187-22",
+   "path": "1/187-22",
    "id": null,
    "eli": null,
    "title": "Besoldungsverordnung der Evangelischen Synode des Kantons Thurgau",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "187-23",
-   "path": "187-23",
+   "path": "1/187-23",
    "id": null,
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau zur Rechtsstellung der ordinierten Amtspersonen",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "187-24",
-   "path": "187-24",
+   "path": "1/187-24",
    "id": "ABl 11/2002",
    "eli": null,
    "title": "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zur Gottesdienstleitung durch Laien",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "187-25",
-   "path": "187-25",
+   "path": "1/187-25",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung über die Amtsübergabe bei Pfarrwechseln",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "187-27",
-   "path": "187-27",
+   "path": "1/187-27",
    "id": "ABl, Beschluss vom 1995-06-26",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "187-28",
-   "path": "187-28",
+   "path": "1/187-28",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Bestätigungswahl der ordinierten Amtsträger und Amtsträgerinnen",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "187-29-stipendienreglement",
-   "path": "187-29-stipendienreglement",
+   "path": "1/187-29-stipendienreglement",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Ausrichtung von kirchlichen Ausbildungsbeiträgen",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "187-122",
-   "path": "187-122",
+   "path": "1/187-122",
    "id": null,
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau «Kirche, Kind und Jugend»",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "187-124",
-   "path": "187-124",
+   "path": "1/187-124",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über Visitationen",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "187-131",
-   "path": "187-131",
+   "path": "1/187-131",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Organisation der Aufsichtskommission der Kirchgemeinde",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "187-132",
-   "path": "187-132",
+   "path": "1/187-132",
    "id": "ABl 12/2014",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Aufgaben und die Tätigkeit der Ombudsstelle",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "187-141",
-   "path": "187-141",
+   "path": "1/187-141",
    "id": "ABl 18/2008",
    "eli": null,
    "title": "Geschäftsreglement des Evangelischen Kirchenrates des Kantons Thurgau",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "187-143-entschadigungsverordnung",
-   "path": "187-143-entschadigungsverordnung",
+   "path": "1/187-143-entschadigungsverordnung",
    "id": "ABl 49/2012",
    "eli": null,
    "title": "Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "187-144",
-   "path": "187-144",
+   "path": "1/187-144",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Abgeltung von kirchlichen Diensten zwischen Kirchgemeinden",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "187-151",
-   "path": "187-151",
+   "path": "1/187-151",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Einteilung der Dekanatskreise und die Organisation der Kapitel",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "187-153",
-   "path": "187-153",
+   "path": "1/187-153",
    "id": "ABl 34/2003",
    "eli": null,
    "title": "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "187-171-finanzausgleichsverordnung",
-   "path": "187-171-finanzausgleichsverordnung",
+   "path": "1/187-171-finanzausgleichsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "187-172",
-   "path": "187-172",
+   "path": "1/187-172",
    "id": "ABl 9/2010",
    "eli": null,
    "title": "Verordnung des Kirchenrates zur Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "187-181",
-   "path": "187-181",
+   "path": "1/187-181",
    "id": "ABl 49/2012",
    "eli": null,
    "title": "Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "187-182",
-   "path": "187-182",
+   "path": "1/187-182",
    "id": "ABl 27/2005",
    "eli": null,
    "title": "Reglement des Evangelischen Kirchenrates über den Fonds für Mütter in Not",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "187-183",
-   "path": "187-183",
+   "path": "1/187-183",
    "id": "ABl 49/2005",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Unterstützung von Institutionen",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "187-191",
-   "path": "187-191",
+   "path": "1/187-191",
    "id": "ABl 42/2017",
    "eli": null,
    "title": "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "187-222",
-   "path": "187-222",
+   "path": "1/187-222",
    "id": "ABl 32/2010",
    "eli": null,
    "title": "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Weiterbildung und Studienurlaube",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "187-225",
-   "path": "187-225",
+   "path": "1/187-225",
    "id": "ABl 33/2003",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über die Pfarramtsstellvertretung",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "187-231",
-   "path": "187-231",
+   "path": "1/187-231",
    "id": "ABl 31/2009",
    "eli": null,
    "title": "Verordnung der Evangelischen Synode des Kantons Thurgau über Ökumene, Mission, Diakonie und Entwicklungszusammenarbeit",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "187-261",
-   "path": "187-261",
+   "path": "1/187-261",
    "id": "ABl 51/52 2018",
    "eli": null,
    "title": "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Aktenführung und Archivierung",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "188-26",
-   "path": "188-26",
+   "path": "1/188-26",
    "id": "ABl 26/2013",
    "eli": null,
    "title": "Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL)",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "188-27",
-   "path": "188-27",
+   "path": "1/188-27",
    "id": "ABl 6/2010",
    "eli": null,
    "title": "Stipendienreglement der Katholischen Landeskirche",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "188-28",
-   "path": "188-28",
+   "path": "1/188-28",
    "id": "ABl 14/2001",
    "eli": null,
    "title": "Verordnung der Katholischen Synode über den Religionsunterricht an der Volksschule",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "188-211-besoldungsverordnung",
-   "path": "188-211-besoldungsverordnung",
+   "path": "1/188-211-besoldungsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "188-212",
-   "path": "188-212",
+   "path": "1/188-212",
    "id": "ABl 32/2010",
    "eli": null,
    "title": "Verordnung der Katholischen Synode betreffend Kloster Fischingen",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "188-215",
-   "path": "188-215",
+   "path": "1/188-215",
    "id": "ABl 33/1996",
    "eli": null,
    "title": "Verordnung der Katholischen Synode über die Gemeindeseelsorge und die caritative Diakonie",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "188-216",
-   "path": "188-216",
+   "path": "1/188-216",
    "id": "ABl 51/2012",
    "eli": null,
    "title": "Verordnung der Katholischen Synode des Kantons Thurgau über die Anderssprachigenseelsorge",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "188-217",
-   "path": "188-217",
+   "path": "1/188-217",
    "id": "ABl 17/1991",
    "eli": null,
    "title": "Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "188-241-grkk",
-   "path": "188-241-grkk",
+   "path": "1/188-241-grkk",
    "id": "ABl 33/2026",
    "eli": null,
    "title": "Geschäftsreglement des Katholischen Kirchenrats des Kantons Thurgau",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "188-251-rwv",
-   "path": "188-251-rwv",
+   "path": "1/188-251-rwv",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Katholischen Kirchenrats über das Rechnungswesen",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "188-252-avfa",
-   "path": "188-252-avfa",
+   "path": "1/188-252-avfa",
    "id": "ABl 51/2012",
    "eli": null,
    "title": "Ausführungsverordnung des Katholischen Kirchenrats zum Finanzausgleichsgesetz der Katholischen Landeskirche Thurgau",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "188-272",
-   "path": "188-272",
+   "path": "1/188-272",
    "id": "ABl 4/1983",
    "eli": null,
    "title": "Verordnung des Katholischen Kirchenrates des Kantons Thurgau betreffend die Stiftungsaufsicht",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "188-291-av",
-   "path": "188-291-av",
+   "path": "1/188-291-av",
    "id": "ABl 9/1996",
    "eli": null,
    "title": "Archivverordnung des Katholischen Kirchenrats",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "211-34-inventarverordnung",
-   "path": "211-34-inventarverordnung",
+   "path": "2/211-34-inventarverordnung",
    "id": "ABl ABl. 24/2010",
    "eli": null,
    "title": "Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "211-111",
-   "path": "211-111",
+   "path": "2/211-111",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über das Zivilstandswesen",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "211-412",
-   "path": "211-412",
+   "path": "2/211-412",
    "id": "ABl 48/1993",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz über das bäuerliche Bodenrecht",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "211-423",
-   "path": "211-423",
+   "path": "2/211-423",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates betreffend die Organisation der Verschreibungsämter und Aufsichtsbehörden über die Viehverpfändung",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "211-431-gnv",
-   "path": "211-431-gnv",
+   "path": "2/211-431-gnv",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Grundbuch- und Notariatswesen",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "211-439-vgnp",
-   "path": "211-439-vgnp",
+   "path": "2/211-439-vgnp",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Grundbuch- und Notariatsprüfung",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "211-442-tg-geoiv",
-   "path": "211-442-tg-geoiv",
+   "path": "2/211-442-tg-geoiv",
    "id": "ABl ABl. 47/2011",
    "eli": null,
    "title": "Geoinformationsverordnung",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "211-443-vv",
-   "path": "211-443-vv",
+   "path": "2/211-443-vv",
    "id": "ABl ABl. 47/2011",
    "eli": null,
    "title": "Vermessungsverordnung",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "221-42",
-   "path": "221-42",
+   "path": "2/221-42",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Regierungsrates über das Handelsregister",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "221-214",
-   "path": "221-214",
+   "path": "2/221-214",
    "id": "ABl ABl. 7/2006",
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Bundesgesetzgebung über den Konsumkredit",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "221-226",
-   "path": "221-226",
+   "path": "2/221-226",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "221-251",
-   "path": "221-251",
+   "path": "2/221-251",
    "id": "ABl ABl. 51/1978",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlich-erklärung von Gesamtarbeitsverträgen",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "221-252",
-   "path": "221-252",
+   "path": "2/221-252",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Normalarbeitsvertrag für hauswirtschaftliche Arbeitsverhältnisse im Kanton Thurgau",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "221-253",
-   "path": "221-253",
+   "path": "2/221-253",
    "id": "ABl 13/2006",
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Thurgau",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "221-254-nav-24h",
-   "path": "221-254-nav-24h",
+   "path": "2/221-254-nav-24h",
    "id": "ABl 48/2020",
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Normalarbeitsvertrag für Angestellte im Haushaltsdienst mit 24-Stunden-Betreuung",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "271-31-informationsverordnung",
-   "path": "271-31-informationsverordnung",
+   "path": "2/271-31-informationsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "281-12-voabk",
-   "path": "281-12-voabk",
+   "path": "2/281-12-voabk",
    "id": "ABl 2/2016",
    "eli": null,
    "title": "Verordnung über die Organisation des Amtes für Betreibungs- und Konkurswesen",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "311-41",
-   "path": "311-41",
+   "path": "3/311-41",
    "id": "ABl ABl. 13/2010",
    "eli": null,
    "title": "Verordnung des Regierungsrates betreffend den Vollzug der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "311-61-ovsta",
-   "path": "311-61-ovsta",
+   "path": "3/311-61-ovsta",
    "id": "ABl ABl. 38/2010",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Organisation der Staatsanwaltschaft",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "313-11",
-   "path": "313-11",
+   "path": "3/313-11",
    "id": "ABl ABl. 38/2010",
    "eli": null,
    "title": "Verordnung betreffend die Zuständigkeiten der kantonalen Behörden gemäss Bundesgesetz über das Verwaltungsstrafrecht (VStrR)",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "331-11",
-   "path": "331-11",
+   "path": "3/331-11",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über das Strafregister",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "340-31-jvv",
-   "path": "340-31-jvv",
+   "path": "3/340-31-jvv",
    "id": null,
    "eli": null,
    "title": "Justizvollzugsverordnung",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "410-31",
-   "path": "410-31",
+   "path": "4/410-31",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Vereinigung von Schulgemeinden und Politischen Gemeinden",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "411-111-vsv",
-   "path": "411-111-vsv",
+   "path": "4/411-111-vsv",
    "id": null,
    "eli": null,
    "title": "Volksschulverordnung",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "411-114-rsv-vs",
-   "path": "411-114-rsv-vs",
+   "path": "4/411-114-rsv-vs",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Rechtsstellung der Lehrpersonen an den Volksschulen",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "411-115-beurteilungsreglement",
-   "path": "411-115-beurteilungsreglement",
+   "path": "4/411-115-beurteilungsreglement",
    "id": "ABl ABl. 5/2008",
    "eli": null,
    "title": "Reglement über die Beurteilung in der Volksschule",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "411-116",
-   "path": "411-116",
+   "path": "4/411-116",
    "id": "ABl ABl. 51/2009",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Rechtsstellung der sonderpädagogischen Fachpersonen an der Volksschule",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "411-411-sonderschulv",
-   "path": "411-411-sonderschulv",
+   "path": "4/411-411-sonderschulv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "411-611-beitragsverordnung",
-   "path": "411-611-beitragsverordnung",
+   "path": "4/411-611-beitragsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "411-661-msv",
-   "path": "411-661-msv",
+   "path": "4/411-661-msv",
    "id": null,
    "eli": null,
    "title": "Musikschulverordnung",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "412-211-bbo",
-   "path": "412-211-bbo",
+   "path": "4/412-211-bbo",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation des Berufsbildungswesens",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "412-212-bbg",
-   "path": "412-212-bbg",
+   "path": "4/412-212-bbg",
    "id": "ABl 48/2014",
    "eli": null,
    "title": "Verordnung über die berufliche Grundbildung",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "412-213-bbw",
-   "path": "412-213-bbw",
+   "path": "4/412-213-bbw",
    "id": "ABl 48/2014",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "412-214-bbb",
-   "path": "412-214-bbb",
+   "path": "4/412-214-bbb",
    "id": "ABl 48/2014",
    "eli": null,
    "title": "Verordnung über die Brückenangebote, die niederschwelligen Ausbildungsangebote und die kantonalen Integrationskurse",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "412-215-bbm",
-   "path": "412-215-bbm",
+   "path": "4/412-215-bbm",
    "id": "ABl 18/2015",
    "eli": null,
    "title": "Verordnung über die Berufsmaturität an den Berufsfachschulen",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "412-225-reglement-hf-betriebswirtschaft",
-   "path": "412-225-reglement-hf-betriebswirtschaft",
+   "path": "4/412-225-reglement-hf-betriebswirtschaft",
    "id": "ABl ABl. 4/2011",
    "eli": null,
    "title": "Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF oder zum diplomierten Betriebswirtschafter HF",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "412-227",
-   "path": "412-227",
+   "path": "4/412-227",
    "id": null,
    "eli": null,
    "title": "Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "412-228-reglement-hf-technik",
-   "path": "412-228-reglement-hf-technik",
+   "path": "4/412-228-reglement-hf-technik",
    "id": "ABl 16/2025",
    "eli": null,
    "title": "Reglement des Departements für Erziehung und Kultur über die Bildungsgänge der höheren Fachschule am Bildungszentrum für Technik",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "413-141-rsv-bm",
-   "path": "413-141-rsv-bm",
+   "path": "4/413-141-rsv-bm",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "413-142",
-   "path": "413-142",
+   "path": "4/413-142",
    "id": "ABl ABl. 50/2007",
    "eli": null,
    "title": "Verordnung über die Organisation der Mittelschulen",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "413-223",
-   "path": "413-223",
+   "path": "4/413-223",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aufnahme in die Maturitäts- und Fachmittelschulen",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "413-224",
-   "path": "413-224",
+   "path": "4/413-224",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "413-226-mkv",
-   "path": "413-226-mkv",
+   "path": "4/413-226-mkv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Maturitätsabteilung an den thurgauischen Kantonsschulen",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "413-228-ims-verordnung",
-   "path": "413-228-ims-verordnung",
+   "path": "4/413-228-ims-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Informatikmittelschule der Kantonsschule Frauenfeld",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "413-253-rrv-fms",
-   "path": "413-253-rrv-fms",
+   "path": "4/413-253-rrv-fms",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Ausbildung an den Fachmittelschulen der thurgauischen Kantonsschulen",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "413-282",
-   "path": "413-282",
+   "path": "4/413-282",
    "id": null,
    "eli": null,
    "title": "Reglement über die Maturitätsprüfungen an der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "413-284",
-   "path": "413-284",
+   "path": "4/413-284",
    "id": "ABl 4/2014",
    "eli": null,
    "title": "Personalreglement der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "414-21",
-   "path": "414-21",
+   "path": "4/414-21",
    "id": "ABl ABl. 46/2009",
    "eli": null,
    "title": "Reglement über die Studiengänge Primarstufe Schuljahre 1 bis 5 und Primarstufe Schuljahre 3 bis 8 der Pädagogischen Hochschule Thurgau",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "414-22",
-   "path": "414-22",
+   "path": "4/414-22",
    "id": "ABl ABl. 40/2011",
    "eli": null,
    "title": "Reglement über den Masterstudiengang Frühe Kindheit der Pädagogischen Hochschule Thurgau und der Universität Konstanz",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "414-24",
-   "path": "414-24",
+   "path": "4/414-24",
    "id": null,
    "eli": null,
    "title": "Gebührenreglement der Pädagogischen Hochschule Thurgau",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "414-25",
-   "path": "414-25",
+   "path": "4/414-25",
    "id": null,
    "eli": null,
    "title": "Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "414-26",
-   "path": "414-26",
+   "path": "4/414-26",
    "id": "ABl ABl. 11/2011",
    "eli": null,
    "title": "Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "414-27",
-   "path": "414-27",
+   "path": "4/414-27",
    "id": "ABl ABl. 18/2010",
    "eli": null,
    "title": "Personalreglement der Pädagogischen Hochschule Thurgau",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "414-28",
-   "path": "414-28",
+   "path": "4/414-28",
    "id": "ABl ABl. 38/2004",
    "eli": null,
    "title": "Geschäftsreglement der Pädagogischen Hochschule Thurgau",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "416-11-stipv",
-   "path": "416-11-stipv",
+   "path": "4/416-11-stipv",
    "id": null,
    "eli": null,
    "title": "Stipendienverordnung",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "416-21-schulgeldverordnung",
-   "path": "416-21-schulgeldverordnung",
+   "path": "4/416-21-schulgeldverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates betreffend die Übernahme von Schulgeldern",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "432-101",
-   "path": "432-101",
+   "path": "4/432-101",
    "id": "ABl 17/2026",
    "eli": null,
    "title": "Gebührenreglement Staatsarchiv",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "432-211",
-   "path": "432-211",
+   "path": "4/432-211",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Bibliotheken",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "432-311-museumsverordnung",
-   "path": "432-311-museumsverordnung",
+   "path": "4/432-311-museumsverordnung",
    "id": "ABl ABl. 51/1998",
    "eli": null,
    "title": "Verordnung über die kantonalen Museen",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "442-11-kulturv",
-   "path": "442-11-kulturv",
+   "path": "4/442-11-kulturv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über die Kulturförderung und die Kulturpflege",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "450-11-tg-nhv",
-   "path": "450-11-tg-nhv",
+   "path": "4/450-11-tg-nhv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz und zur Pflege der Natur und der Heimat",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "511-54",
-   "path": "511-54",
+   "path": "5/511-54",
    "id": "ABl ABl. 47/2012",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Zuständigkeit für Disziplinarstrafen und den Vollzug von Urteilen im Bereich des Militärstrafgesetzes",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "514-52",
-   "path": "514-52",
+   "path": "5/514-52",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug der eidgenössischen Waffengesetzgebung",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "520-11",
-   "path": "520-11",
+   "path": "5/520-11",
    "id": "ABl ABl. 48/2004",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "530-11",
-   "path": "530-11",
+   "path": "5/530-11",
    "id": "ABl 32/2005",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über die Bewältigung von ausserordentlichen Lagen",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "541-11",
-   "path": "541-11",
+   "path": "5/541-11",
    "id": "ABl ABl. 47/2009",
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen und des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "551-6",
-   "path": "551-6",
+   "path": "5/551-6",
    "id": "ABl 25/2012",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Datenbearbeitung durch die Kantonspolizei",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "551-11-polv",
-   "path": "551-11-polv",
+   "path": "5/551-11-polv",
    "id": "ABl ABl. 25/2012",
    "eli": null,
    "title": "Polizeiverordnung",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "551-41-beforderungsverordnung-befv",
-   "path": "551-41-beforderungsverordnung-befv",
+   "path": "5/551-41-beforderungsverordnung-befv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Beförderungen der Polizistinnen und Polizisten",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "552-12",
-   "path": "552-12",
+   "path": "5/552-12",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit vom 21. Januar 1976",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "553-1",
-   "path": "553-1",
+   "path": "5/553-1",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über die privaten polizeiähnlichen Tätigkeiten",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "554-121",
-   "path": "554-121",
+   "path": "5/554-121",
    "id": "ABl 50/2002",
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug der eidgenössischen Reisendengewerbegesetzgebung",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "611-11-fhv",
-   "path": "611-11-fhv",
+   "path": "6/611-11-fhv",
    "id": "ABl ABl. 49/2011",
    "eli": null,
    "title": "Finanzhaushaltsverordnung",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "611-14",
-   "path": "611-14",
+   "path": "6/611-14",
    "id": "ABl 51/996",
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug des Bundesbeschlusses über die Sperrung und die Freigabe von Krediten im Voranschlag der Schweizerischen Eidgenossenschaft (Kreditsperrungsbeschluss, KSB)",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "611-21",
-   "path": "611-21",
+   "path": "6/611-21",
    "id": "ABl 49/2021",
    "eli": null,
    "title": "Verordnung über die Überprüfung der Lohngleichheitsanalyse",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "613-11-fav",
-   "path": "613-11-fav",
+   "path": "6/613-11-fav",
    "id": null,
    "eli": null,
    "title": "Finanzausgleichsverordnung",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "631-1-vgv",
-   "path": "631-1-vgv",
+   "path": "6/631-1-vgv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "631-11-rrv-vgv",
-   "path": "631-11-rrv-vgv",
+   "path": "6/631-11-rrv-vgv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Gebühren der kantonalen Verwaltungsbehörden",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "638-1-vgg",
-   "path": "638-1-vgg",
+   "path": "6/638-1-vgg",
    "id": null,
    "eli": null,
    "title": "Verordnung des Grossen Rates über die Gebühren der Strafverfolgungs- und Gerichtsbehörden",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "640-11-stv",
-   "path": "640-11-stv",
+   "path": "6/640-11-stv",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "640-12-schav",
-   "path": "640-12-schav",
+   "path": "6/640-12-schav",
    "id": null,
    "eli": null,
    "title": "Grundstückschätzungsverordnung",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "640-13-vakp",
-   "path": "640-13-vakp",
+   "path": "6/640-13-vakp",
    "id": "ABl 47/2022",
    "eli": null,
    "title": "Verordnung über den Ausgleich der kalten Progression",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "640-14-ev",
-   "path": "640-14-ev",
+   "path": "6/640-14-ev",
    "id": "ABl ABl. 27/2025",
    "eli": null,
    "title": "Verordnung über die Entschädigung der Gemeindesteuerämter",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "640-21",
-   "path": "640-21",
+   "path": "6/640-21",
    "id": null,
    "eli": null,
    "title": "Berufskostenverordnung",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "640-22",
-   "path": "640-22",
+   "path": "6/640-22",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Anrechnung ausländischer Quellensteuern",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "641-21-hundev",
-   "path": "641-21-hundev",
+   "path": "6/641-21-hundev",
    "id": null,
    "eli": null,
    "title": "Hundeverordnung",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "642-2",
-   "path": "642-2",
+   "path": "6/642-2",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz über die Verrechnungssteuer (VStG)",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "642-11",
-   "path": "642-11",
+   "path": "6/642-11",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz über die direkte Bundessteuer (DBG)",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "661-11",
-   "path": "661-11",
+   "path": "6/661-11",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "700-1-pbv",
-   "path": "700-1-pbv",
+   "path": "7/700-1-pbv",
    "id": "ABl 38/2012",
    "eli": null,
    "title": "Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "700-3-ksv",
-   "path": "700-3-ksv",
+   "path": "7/700-3-ksv",
    "id": "ABl 20/2020",
    "eli": null,
    "title": "Kleinsiedlungsverordnung",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "700-41-gvksv",
-   "path": "700-41-gvksv",
+   "path": "7/700-41-gvksv",
    "id": "ABl 12/2023",
    "eli": null,
    "title": "Verordnung zum Gesetz über Vereinbarungen zur Milderung finanzieller Härtefälle von raumplanerischen Massnahmen in Kleinsiedlungen",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "708-11-feuerschutzverordnung-fsv",
-   "path": "708-11-feuerschutzverordnung-fsv",
+   "path": "7/708-11-feuerschutzverordnung-fsv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über den Feuerschutz",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "720-11-vob",
-   "path": "720-11-vob",
+   "path": "7/720-11-vob",
    "id": "ABl 8/2022",
    "eli": null,
    "title": "Verordnung über das öffentliche Beschaffungswesen",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "721-11-wbsnv",
-   "path": "721-11-wbsnv",
+   "path": "7/721-11-wbsnv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "721-81-wnv",
-   "path": "721-81-wnv",
+   "path": "7/721-81-wnv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Wassernutzungsgesetz",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "723-11-unv",
-   "path": "723-11-unv",
+   "path": "7/723-11-unv",
    "id": "ABl 11/2016",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über die Nutzung des Untergrundes",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "725-10-strwv",
-   "path": "725-10-strwv",
+   "path": "7/725-10-strwv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über Strassen und Wege",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "725-11",
-   "path": "725-11",
+   "path": "7/725-11",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Einführung des Bundesgesetzes über die Nationalstrassen",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "725-12-ggv",
-   "path": "725-12-ggv",
+   "path": "7/725-12-ggv",
    "id": "ABl 49/2017",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Gebühren für den gesteigerten Gemeingebrauch von Kantonsstrassen und -wegen",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "725-16",
-   "path": "725-16",
+   "path": "7/725-16",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "731-11-env",
-   "path": "731-11-env",
+   "path": "7/731-11-env",
    "id": null,
    "eli": null,
    "title": "Energienutzungsverordnung",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "741-2",
-   "path": "741-2",
+   "path": "7/741-2",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "741-11-svav",
-   "path": "741-11-svav",
+   "path": "7/741-11-svav",
    "id": "ABl ABl. 49/2010",
    "eli": null,
    "title": "Strassenverkehrsabgabenverordnung",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "742-11-fovv",
-   "path": "742-11-fovv",
+   "path": "7/742-11-fovv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über die Förderung des öffentlichen Verkehrs",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "746-1-rlv",
-   "path": "746-1-rlv",
+   "path": "7/746-1-rlv",
    "id": "ABl 10/2011",
    "eli": null,
    "title": "Verordnung zur eidgenössischen Rohrleitungsgesetzgebung",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "747-11",
-   "path": "747-11",
+   "path": "7/747-11",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Gebühren der Schiffahrtskontrolle",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "747-21",
-   "path": "747-21",
+   "path": "7/747-21",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über die Wasserfahrzeugsteuer",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "748-11",
-   "path": "748-11",
+   "path": "7/748-11",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Luftfahrtgesetzgebung des Bundes",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "811-121-gesbv",
-   "path": "811-121-gesbv",
+   "path": "8/811-121-gesbv",
    "id": null,
    "eli": null,
    "title": "Gesundheitsberufeverordnung",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "811-314",
-   "path": "811-314",
+   "path": "8/811-314",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "812-2-hmv",
-   "path": "812-2-hmv",
+   "path": "8/812-2-hmv",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Heilmittelverordnung",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "812-41-vta",
-   "path": "812-41-vta",
+   "path": "8/812-41-vta",
    "id": "ABl 36/2022",
    "eli": null,
    "title": "Verordnung über Plakatwerbung und Jugendschutz für Tabak und Alkohol",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "812-51",
-   "path": "812-51",
+   "path": "8/812-51",
    "id": "ABl 11/2010",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Vollzug der eidgenössischen Gesetzgebung zum Schutz vor Passivrauchen",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "814-03-usgv",
-   "path": "814-03-usgv",
+   "path": "8/814-03-usgv",
    "id": "ABl 52/2011",
    "eli": null,
    "title": "Verordnung zur Umweltschutzgesetzgebung",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "814-011",
-   "path": "814-011",
+   "path": "8/814-011",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Umweltverträglichkeitsprüfung",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "814-041-abfallverordnung",
-   "path": "814-041-abfallverordnung",
+   "path": "8/814-041-abfallverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Abfallbewirtschaftung",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "814-211-rrv-eg-gschg",
-   "path": "814-211-rrv-eg-gschg",
+   "path": "8/814-211-rrv-eg-gschg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz und zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "814-811-rrv-chemg",
-   "path": "814-811-rrv-chemg",
+   "path": "8/814-811-rrv-chemg",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Chemikaliengesetzgebung des Bundes",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "817-21",
-   "path": "817-21",
+   "path": "8/817-21",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "818-12",
-   "path": "818-12",
+   "path": "8/818-12",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "819-11-vetv",
-   "path": "819-11-vetv",
+   "path": "8/819-11-vetv",
    "id": "ABl 12/2022",
    "eli": null,
    "title": "Verordnung über das Veterinärwesen",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "821-421",
-   "path": "821-421",
+   "path": "8/821-421",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates betreffend Bestellung einer kantonalen Einigungsstelle",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "822-11",
-   "path": "822-11",
+   "path": "8/822-11",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Bundesgesetzgebung über die Arbeit in Industrie, Gewerbe und Handel",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "822-31",
-   "path": "822-31",
+   "path": "8/822-31",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz über die Heimarbeit (Heimarbeitsgesetz)",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "823-20",
-   "path": "823-20",
+   "path": "8/823-20",
    "id": "ABl 47/2007",
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie zur Bundesgesetzgebung gegen die Schwarzarbeit",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "831-10",
-   "path": "831-10",
+   "path": "8/831-10",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "831-14-vkbv",
-   "path": "831-14-vkbv",
+   "path": "8/831-14-vkbv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates über die Verwaltungskostenbeiträge an die AHV/IV/EO/FL",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "831-31-tg-elv",
-   "path": "831-31-tg-elv",
+   "path": "8/831-31-tg-elv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "831-411-gebr",
-   "path": "831-411-gebr",
+   "path": "8/831-411-gebr",
    "id": "ABl ABl. 8/2011",
    "eli": null,
    "title": "Gebührenreglement",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "832-10-tg-kvv",
-   "path": "832-10-tg-kvv",
+   "path": "8/832-10-tg-kvv",
    "id": "ABl ABl. 51/2011",
    "eli": null,
    "title": "Krankenversicherungsverordnung",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "832-12-vezl",
-   "path": "832-12-vezl",
+   "path": "8/832-12-vezl",
    "id": "ABl 32/2013",
    "eli": null,
    "title": "Verordnung über die Einschränkung der Zulassung von Leistungserbringern und Leistungserbringerinnen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "832-20",
-   "path": "832-20",
+   "path": "8/832-20",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz vom 20. März 1981 über die Unfallversicherung",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "836-11-tg-famzv",
-   "path": "836-11-tg-famzv",
+   "path": "8/836-11-tg-famzv",
    "id": null,
    "eli": null,
    "title": "Familienzulagenverordnung",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "836-21",
-   "path": "836-21",
+   "path": "8/836-21",
    "id": null,
    "eli": null,
    "title": "Reglement der Familienausgleichskasse des Kantons Thurgau",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "836-41-aliv",
-   "path": "836-41-aliv",
+   "path": "8/836-41-aliv",
    "id": null,
    "eli": null,
    "title": "Alimentenhilfeverordnung",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "837-11-masv",
-   "path": "837-11-masv",
+   "path": "8/837-11-masv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "837-31-kassenreglement",
-   "path": "837-31-kassenreglement",
+   "path": "8/837-31-kassenreglement",
    "id": null,
    "eli": null,
    "title": "Reglement des Regierungsrates über die Arbeitslosenkasse des Kantons Thurgau",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "842-11",
-   "path": "842-11",
+   "path": "8/842-11",
    "id": "ABl 19/1980",
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Gesetzgebung über Massnahmen zur Förderung des Wohnungsbaues",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "842-15",
-   "path": "842-15",
+   "path": "8/842-15",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "850-11-shv",
-   "path": "850-11-shv",
+   "path": "8/850-11-shv",
    "id": null,
    "eli": null,
    "title": "Sozialhilfeverordnung",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "850-61-ivse-verordnung",
-   "path": "850-61-ivse-verordnung",
+   "path": "8/850-61-ivse-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zur Interkantonalen Vereinbarung für soziale Einrichtungen",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "850-71-hav",
-   "path": "850-71-hav",
+   "path": "8/850-71-hav",
    "id": null,
    "eli": null,
    "title": "Heimaufsichtsverordnung",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "910-11-lwv",
-   "path": "910-11-lwv",
+   "path": "9/910-11-lwv",
    "id": null,
    "eli": null,
    "title": "Landwirtschaftsverordnung",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "913-21-meliorationsverordnung-melv",
-   "path": "913-21-meliorationsverordnung-melv",
+   "path": "9/913-21-meliorationsverordnung-melv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über Bodenverbesserungen und landwirtschaftliche Hochbauten",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "921-11-waldv",
-   "path": "921-11-waldv",
+   "path": "9/921-11-waldv",
    "id": null,
    "eli": null,
    "title": "Waldverordnung",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "921-13",
-   "path": "921-13",
+   "path": "9/921-13",
    "id": "ABl 44/2013",
    "eli": null,
    "title": "Revierförsterverordnung",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "922-11-jgrv",
-   "path": "922-11-jgrv",
+   "path": "9/922-11-jgrv",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zum Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "923-11-fiv",
-   "path": "923-11-fiv",
+   "path": "9/923-11-fiv",
    "id": null,
    "eli": null,
    "title": "Fischereiverordnung",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "923-421",
-   "path": "923-421",
+   "path": "9/923-421",
    "id": null,
    "eli": null,
    "title": "Reglement des Departementes für Justiz und Sicherheit über die Verpachtung der Gemeindefischereirechte",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "935-21-kspv",
-   "path": "935-21-kspv",
+   "path": "9/935-21-kspv",
    "id": "ABl 50/2020",
    "eli": null,
    "title": "Kleinspielverordnung",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "935-523-lfv",
-   "path": "935-523-lfv",
+   "path": "9/935-523-lfv",
    "id": null,
    "eli": null,
    "title": "Lotteriefondsverordnung",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "941-21",
-   "path": "941-21",
+   "path": "9/941-21",
    "id": "ABl ABl. 26/2007",
    "eli": null,
    "title": "Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über das Messwesen",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "941-41",
-   "path": "941-41",
+   "path": "9/941-41",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates zur eidgenössischen Sprengstoffgesetzgebung",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "942-21",
-   "path": "942-21",
+   "path": "9/942-21",
    "id": null,
    "eli": null,
    "title": "Verordnung des Regierungsrates betreffend die Anschrift der Detailpreise",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "956-11",
-   "path": "956-11",
+   "path": "9/956-11",
    "id": null,
    "eli": null,
    "title": "Reglement des Grossen Rates über die Organisation der Gebäudeversicherung des Kantons Thurgau",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "956-12",
-   "path": "956-12",
+   "path": "9/956-12",
    "id": null,
    "eli": null,
    "title": "Reglement des Verwaltungsrates über die Versicherungsbedingungen der Gebäudeversicherung",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "956-13",
-   "path": "956-13",
+   "path": "9/956-13",
    "id": null,
    "eli": null,
    "title": "Schätzungsverordnung des Verwaltungsrates der Gebäudeversicherung",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "956-21",
-   "path": "956-21",
+   "path": "9/956-21",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Reglement des Verwaltungsrates der Gebäudeversicherung über die Abgrenzung von Gebäude und Fahrhabe",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "956-121",
-   "path": "956-121",
+   "path": "9/956-121",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement der Gebäudeversicherung des Kantons Thurgau",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "110",
-   "path": "110",
+   "path": "1/110",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen dem Grossherzogtum Baden und dem Kanton Thurgau betreffend die Grenzberichtigung bei Konstanz",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "111",
-   "path": "111",
+   "path": "1/111",
    "id": null,
    "eli": null,
    "title": "Beschluss der Regierungs-Kommission betreffend die Bestimmung von Farbe, Wappen und Siegel des Kantons",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "132",
-   "path": "132",
+   "path": "1/132",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzgemeinde zürcherisch und thurgauisch Wilen",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "142-611",
-   "path": "142-611",
+   "path": "1/142-611",
    "id": null,
    "eli": null,
    "title": "Weisung des Departementes für Justiz und Sicherheit betreffend Kleiner Grenzverkehr mit Deutschland",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "142-621",
-   "path": "142-621",
+   "path": "1/142-621",
    "id": null,
    "eli": null,
    "title": "Weisung des Departementes für Justiz und Sicherheit betreffend Kleiner Grenzverkehr mit Österreich",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "170-72",
-   "path": "170-72",
+   "path": "1/170-72",
    "id": null,
    "eli": null,
    "title": "Open Government Data Verordnung",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "171-1",
-   "path": "171-1",
+   "path": "1/171-1",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung des Grossen Rats des Kantons Thurgau",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "171-11",
-   "path": "171-11",
+   "path": "1/171-11",
    "id": null,
    "eli": null,
    "title": "Beschluss des Grossen Rats über die Entschädigung seiner Mitglieder und der Fraktionen",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "171-111",
-   "path": "171-111",
+   "path": "1/171-111",
    "id": null,
    "eli": null,
    "title": "Richtlinien zur Umsetzung von § 29 Abs. 2 der Kantonsverfassung über die Unvereinbarkeit",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "172-2",
-   "path": "172-2",
+   "path": "1/172-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Konferenz der Kantonsregierungen",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "172-41",
-   "path": "172-41",
+   "path": "1/172-41",
    "id": null,
    "eli": null,
    "title": "Richtlinien für die Kommunikation der Kantonalen Verwaltung Thurgau",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "176-31",
-   "path": "176-31",
+   "path": "1/176-31",
    "id": null,
    "eli": null,
    "title": "Anwaltstarif in Zivil- und Strafsachen",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "187-11",
-   "path": "187-11",
+   "path": "1/187-11",
    "id": null,
    "eli": null,
    "title": "Verfassung der Evangelischen Landeskirche des Kantons Thurgau",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "187-12",
-   "path": "187-12",
+   "path": "1/187-12",
    "id": null,
    "eli": null,
    "title": "Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "187-21",
-   "path": "187-21",
+   "path": "1/187-21",
    "id": null,
    "eli": null,
    "title": "Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "187-51",
-   "path": "187-51",
+   "path": "1/187-51",
    "id": null,
    "eli": null,
    "title": "Übereinkunft betreffend die kirchliche Besorgung der in Grenzgebieten des Kantons St. Gallen wohnenden Evangelischen, welche für ihre kirchlichen Angelegenheiten einer benachbarten Pfarrgemeinde des Kantons Thurgau zugeteilt werden",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "187-53",
-   "path": "187-53",
+   "path": "1/187-53",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Schaffhausen und Thurgau betreffend die evangelisch-reformierte Kirchgemeinde Burg bei Stein am Rhein",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "187-221",
-   "path": "187-221",
+   "path": "1/187-221",
    "id": null,
    "eli": null,
    "title": "Anstellungsrichtlinien der Evangelischen Synode des Kantons Thurgau für katechetisch und sozial-diakonisch Tätige der Kirchgemeinden",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "187-511",
-   "path": "187-511",
+   "path": "1/187-511",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen dem evangelischen Kirchenrat des Kantons St. Gallen und dem evangelischen Kirchenrat des Kantons Thurgau betreffend Aufhebung der bisherigen kirchlichen Zuteilung der Evangelischen in den politischen Gemeinden Wil und Bronschhofen zu der Gemeinde Sirnach und Einverleibung der evangelischen Einwohner der thurgauischen Ortschaft Rickenbach in die neu zu gründende Kirchgemeinde Wil",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "187-512",
-   "path": "187-512",
+   "path": "1/187-512",
    "id": null,
    "eli": null,
    "title": "Nachtrag zur Übereinkunft vom 11./14. Juni 1889 betreffend Zuteilung der evangelischen Einwohner zu Rickenbach und Wilen an die evangelische Kirchgemeinde Wil",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "187-520",
-   "path": "187-520",
+   "path": "1/187-520",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Ständen Zürich und Thurgau betreffend definitive Regulierung der kirchlichen Verhältnisse der Höfe Renggerschwil, Scheurli und Emmerwies",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "187-521",
-   "path": "187-521",
+   "path": "1/187-521",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzortschaften zürcherisch und thurgauisch Wilen",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "187-522",
-   "path": "187-522",
+   "path": "1/187-522",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen dem Evangelischen Kirchenrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Bereinigung der Grenzen zwischen der Evangelischen Kirchgemeinde Aadorf-Aawangen und der Evangelisch-reformierten Kirchgemeinde Elgg",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "187-523",
-   "path": "187-523",
+   "path": "1/187-523",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen dem Regierungsrat des Kantons Zürich und dem evangelischen Kirchenrat des Kantons Thurgau über die Kirchenverhältnisse der Höfe Reggtal, Meiersboden und Horn",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "187-524",
-   "path": "187-524",
+   "path": "1/187-524",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen dem Evangelischen Kirchenrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Änderung der Grenzverhältnisse zwischen der Evangelischen Kirchgemeinde Dussnang und der Evangelisch-reformierten Kirchgemeinde Sitzberg",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "187-525",
-   "path": "187-525",
+   "path": "1/187-525",
    "id": null,
    "eli": null,
    "title": "Übereinkunft «Diakonie Schweiz»",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "187-531",
-   "path": "187-531",
+   "path": "1/187-531",
    "id": null,
    "eli": null,
    "title": "Ausführungsvertrag zwischen den evangelischen Kirchenräten von Schaffhausen und Thurgau betreffend die evangelische Kirchgemeinde Burg bei Stein am Rhein",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "188-11",
-   "path": "188-11",
+   "path": "1/188-11",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen dem Heiligen Stuhl und den Regierungen der Kantone Luzern, Bern, Solothurn und Zug betreffend die Wiederherstellung und neue Umschreibung des Bistums Basel",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "188-12",
-   "path": "188-12",
+   "path": "1/188-12",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen dem Heiligen Stuhl und der Regierung des Kantons Thurgau betreffend den Beitritt des hohen Standes Thurgau zum Bistum Basel",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "188-13",
-   "path": "188-13",
+   "path": "1/188-13",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Ständen Luzern, Bern, Solothurn und Zug betreffend die Organisation des Bistums Basel",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "188-21",
-   "path": "188-21",
+   "path": "1/188-21",
    "id": null,
    "eli": null,
    "title": "Verfassung der Katholischen Landeskirche des Kantons Thurgau",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "188-24",
-   "path": "188-24",
+   "path": "1/188-24",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung der Katholischen Synode des Kantons Thurgau",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "188-31",
-   "path": "188-31",
+   "path": "1/188-31",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen dem katholischen Administrationsrat des Kantons St. Gallen und dem katholischen Kirchenrat des Kantons Thurgau betreffend die Kollaturverhältnisse in Hagenwil, Sitterdorf und Rickenbach",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "188-33",
-   "path": "188-33",
+   "path": "1/188-33",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Raach wohnhaften Katholiken",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "188-34",
-   "path": "188-34",
+   "path": "1/188-34",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Ruggisberg wohnhaften Katholiken",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "188-131",
-   "path": "188-131",
+   "path": "1/188-131",
    "id": null,
    "eli": null,
    "title": "Zusatzvereinbarung zwischen dem Schweizerischen Bundesrat und dem Heiligen Stuhl über die Organisation des Bistums Basel",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "188-271",
-   "path": "188-271",
+   "path": "1/188-271",
    "id": null,
    "eli": null,
    "title": "Weisung des Katholischen Kirchenrates betreffend Verwendung der katholischen Armenfonds",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "211-24",
-   "path": "211-24",
+   "path": "2/211-24",
    "id": null,
    "eli": null,
    "title": "Kindes- und Erwachsenenschutzverordnung",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "211-435",
-   "path": "211-435",
+   "path": "2/211-435",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über Grundstücke, die in den beiden Kantonen liegen",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "211-436",
-   "path": "211-436",
+   "path": "2/211-436",
    "id": null,
    "eli": null,
    "title": "Übereinkommen zwischen den Regierungen der Kantone St. Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "211-445",
-   "path": "211-445",
+   "path": "2/211-445",
    "id": null,
    "eli": null,
    "title": "Geoinformationsweisung",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "218-5",
-   "path": "218-5",
+   "path": "2/218-5",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "271-11",
-   "path": "271-11",
+   "path": "2/271-11",
    "id": null,
    "eli": null,
    "title": "Zivil- und Strafrechtspflegeverordnung",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "281-31",
-   "path": "281-31",
+   "path": "2/281-31",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen der Schweizerischen Eidgenossenschaft und der Krone Württemberg betreffend die Konkursverhältnisse und die gleiche Behandlung der beiderseitigen Staatsangehörigen in Konkursfällen",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "281-32",
-   "path": "281-32",
+   "path": "2/281-32",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen den schweizerischen Kantonen Zürich, Bern, Luzern, Unterwalden (ob und nid dem Wald), Freiburg, Solothurn, Basel (Stadt- und Landteil), Schaffhausen, St. Gallen, Graubünden, Aargau, Thurgau, Tessin, Waadt, Wallis, Neuenburg, Genf sowie Appenzell AR und dem Königreich Bayern über gleichmässige Behandlung der gegenseitigen Staatsangehörigen in Konkursfällen",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "311-4",
-   "path": "311-4",
+   "path": "3/311-4",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung (beziehungsweise Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "341-1",
-   "path": "341-1",
+   "path": "3/341-1",
    "id": null,
    "eli": null,
    "title": "Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "411-71",
-   "path": "411-71",
+   "path": "4/411-71",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St. Gallen zum Kanton Thurgau",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "411-72",
-   "path": "411-72",
+   "path": "4/411-72",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "411-74",
-   "path": "411-74",
+   "path": "4/411-74",
    "id": null,
    "eli": null,
    "title": "Rahmenvertrag zwischen dem Kanton Thurgau und dem Kanton Zürich über den kantonsübergreifenden Schulbesuch",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "411-75",
-   "path": "411-75",
+   "path": "4/411-75",
    "id": null,
    "eli": null,
    "title": "Konkordat über die Schulkoordination",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "412-612",
-   "path": "412-612",
+   "path": "4/412-612",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "412-613",
-   "path": "412-613",
+   "path": "4/412-613",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "412-615",
-   "path": "412-615",
+   "path": "4/412-615",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "412-618",
-   "path": "412-618",
+   "path": "4/412-618",
    "id": null,
    "eli": null,
    "title": "Interkantonale Fachhochschulvereinbarung ab 2005",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "412-620",
-   "path": "412-620",
+   "path": "4/412-620",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "412-633",
-   "path": "412-633",
+   "path": "4/412-633",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Ost – Ostschweizer Fachhochschule",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "412-636",
-   "path": "412-636",
+   "path": "4/412-636",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "412-637",
-   "path": "412-637",
+   "path": "4/412-637",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "413-12",
-   "path": "413-12",
+   "path": "4/413-12",
    "id": null,
    "eli": null,
    "title": "Beschluss des Grossen Rates betreffend Standorte der Berufsfach- und Mittelschulen",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "413-13",
-   "path": "413-13",
+   "path": "4/413-13",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "413-28",
-   "path": "413-28",
+   "path": "4/413-28",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "414-1",
-   "path": "414-1",
+   "path": "4/414-1",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "414-3",
-   "path": "414-3",
+   "path": "4/414-3",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "414-243",
-   "path": "414-243",
+   "path": "4/414-243",
    "id": null,
    "eli": null,
    "title": "Disziplinarordnung der Pädagogischen Hochschule Thurgau",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "415-11",
-   "path": "415-11",
+   "path": "4/415-11",
    "id": null,
    "eli": null,
    "title": "Sportförderungs- und Sportfondsverordnung",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "416-12",
-   "path": "416-12",
+   "path": "4/416-12",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "416-31",
-   "path": "416-31",
+   "path": "4/416-31",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "416-41",
-   "path": "416-41",
+   "path": "4/416-41",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für schulische Angebote in Spitälern",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "442-2",
-   "path": "442-2",
+   "path": "4/442-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "450-65",
-   "path": "450-65",
+   "path": "4/450-65",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Errichtung eines naturwissenschaftlichen Reservates in der Petribucht, Paradies-Schlatt",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "512-51",
-   "path": "512-51",
+   "path": "5/512-51",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend den Vollzug der Verordnung des Bundesrates über die Arbeitsleistung infolge Militärdienstverweigerung",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "541-1",
-   "path": "541-1",
+   "path": "5/541-1",
    "id": null,
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "541-2",
-   "path": "541-2",
+   "path": "5/541-2",
    "id": null,
    "eli": null,
    "title": "Verwaltungsvereinbarung zwischen dem Kanton Thurgau und der Schweizerischen Eidgenossenschaft über die Zusammenarbeit zwischen der Kantonspolizei Thurgau und dem Grenzwachtkorps beziehungsweise der Eidgenössischen Zollverwaltung",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "552-1",
-   "path": "552-1",
+   "path": "5/552-1",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "552-2",
-   "path": "552-2",
+   "path": "5/552-2",
    "id": null,
    "eli": null,
    "title": "Übereinkunft betreffend die Polizeitransporte",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "552-3",
-   "path": "552-3",
+   "path": "5/552-3",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N 1 und der N 7",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "552-5",
-   "path": "552-5",
+   "path": "5/552-5",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die interkantonalen Polizeieinsätze",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "552-6",
-   "path": "552-6",
+   "path": "5/552-6",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "552-11",
-   "path": "552-11",
+   "path": "5/552-11",
    "id": null,
    "eli": null,
    "title": "Beschluss des Grossen Rates betreffend den Beitritt des Kantons Thurgau zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "552-14",
-   "path": "552-14",
+   "path": "5/552-14",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Errichtung und den Betrieb einer Ostschweizer Polizeischule in Amriswil",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "554-15",
-   "path": "554-15",
+   "path": "5/554-15",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Schaffhausen, St. Gallen und Thurgau sowie der Eidgenössischen Spielbankenkommission über die Zusammenarbeit bei der Verfolgung von Widerhandlungen gegen die eidgenössische Spielbankengesetzgebung",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "554-511",
-   "path": "554-511",
+   "path": "5/554-511",
    "id": null,
    "eli": null,
    "title": "Gastgewerbe- und Alkoholhandelsverordnung",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "613-3",
-   "path": "613-3",
+   "path": "6/613-3",
    "id": null,
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "641-81",
-   "path": "641-81",
+   "path": "6/641-81",
    "id": null,
    "eli": null,
    "title": "Erbschafts- und Schenkungssteuerverordnung",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "671-1",
-   "path": "671-1",
+   "path": "6/671-1",
    "id": null,
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "672-1",
-   "path": "672-1",
+   "path": "6/672-1",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung mit Deutschland betreffend Steuerbefreiung für Vermächtnisse und Schenkungen",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "672-2",
-   "path": "672-2",
+   "path": "6/672-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die steuerliche Behandlung von Zuwendungen zu ausschliesslich uneigennützigen Zwecken",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "672-501",
-   "path": "672-501",
+   "path": "6/672-501",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "672-503",
-   "path": "672-503",
+   "path": "6/672-503",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Luzern betreffend Befreiung von der Erbschaftssteuer",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "672-509",
-   "path": "672-509",
+   "path": "6/672-509",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung zwischen den Regierungsräten der Kantone Thurgau und Zug betreffend Befreiung von der Erbschaftssteuer",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "672-514",
-   "path": "672-514",
+   "path": "6/672-514",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Regierungsrat des Kantons Thurgau betreffend Befreiung von der Erbschafts- oder Schenkungssteuer auf Zuwendungen für gemeinnützige Zwecke",
@@ -8528,7 +8528,7 @@
   },
   {
    "slug": "672-515",
-   "path": "672-515",
+   "path": "6/672-515",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Thurgau und dem Regierungsrat des Kantons Appenzell A. Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige oder religiöse Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern",
@@ -8549,7 +8549,7 @@
   },
   {
    "slug": "672-518",
-   "path": "672-518",
+   "path": "6/672-518",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer",
@@ -8570,7 +8570,7 @@
   },
   {
    "slug": "672-522",
-   "path": "672-522",
+   "path": "6/672-522",
    "id": null,
    "eli": null,
    "title": "Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Vaud en matière d'exonération de l'impôt sur les successions et donations",
@@ -8591,7 +8591,7 @@
   },
   {
    "slug": "672-523",
-   "path": "672-523",
+   "path": "6/672-523",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Wallis betreffend die Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -8612,7 +8612,7 @@
   },
   {
    "slug": "672-524",
-   "path": "672-524",
+   "path": "6/672-524",
    "id": null,
    "eli": null,
    "title": "Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Neuchâtel en matière d'exonération de l'impôt sur les successions et sur les donations",
@@ -8633,7 +8633,7 @@
   },
   {
    "slug": "672-525",
-   "path": "672-525",
+   "path": "6/672-525",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Thurgau und Solothurn betreffend Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -8654,7 +8654,7 @@
   },
   {
    "slug": "672-526",
-   "path": "672-526",
+   "path": "6/672-526",
    "id": null,
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Uri und Thurgau betreffend die Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -8675,7 +8675,7 @@
   },
   {
    "slug": "691",
-   "path": "691",
+   "path": "6/691",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -8696,7 +8696,7 @@
   },
   {
    "slug": "700-2",
-   "path": "700-2",
+   "path": "7/700-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -8717,7 +8717,7 @@
   },
   {
    "slug": "700-4",
-   "path": "700-4",
+   "path": "7/700-4",
    "id": null,
    "eli": null,
    "title": "Gesetz über Vereinbarungen zur Milderung finanzieller Härtefälle von raumplanerischen Massnahmen in Kleinsiedlungen",
@@ -8738,7 +8738,7 @@
   },
   {
    "slug": "700-11",
-   "path": "700-11",
+   "path": "7/700-11",
    "id": null,
    "eli": null,
    "title": "Weisung des Regierungsrates über die Abwicklung von Baugesuchs- und Planungsgeschäften in der kantonalen Verwaltung",
@@ -8759,7 +8759,7 @@
   },
   {
    "slug": "708-14",
-   "path": "708-14",
+   "path": "7/708-14",
    "id": null,
    "eli": null,
    "title": "Staatsvertrag zwischen dem Kanton Zürich und dem Kanton Thurgau über den Zweckverband Feuerwehr Weinland",
@@ -8780,7 +8780,7 @@
   },
   {
    "slug": "720-3",
-   "path": "720-3",
+   "path": "7/720-3",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -8801,7 +8801,7 @@
   },
   {
    "slug": "720-4",
-   "path": "720-4",
+   "path": "7/720-4",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -8822,7 +8822,7 @@
   },
   {
    "slug": "720-61",
-   "path": "720-61",
+   "path": "7/720-61",
    "id": null,
    "eli": null,
    "title": "Gegenrechtserklärungen betreffend öffentliches Beschaffungswesen",
@@ -8843,7 +8843,7 @@
   },
   {
    "slug": "720-111",
-   "path": "720-111",
+   "path": "7/720-111",
    "id": null,
    "eli": null,
    "title": "Weisung zum öffentlichen Beschaffungswesen",
@@ -8864,7 +8864,7 @@
   },
   {
    "slug": "721-21",
-   "path": "721-21",
+   "path": "7/721-21",
    "id": null,
    "eli": null,
    "title": "Übereinkunft betreffend die Korrektion der Goldach bei Horn",
@@ -8885,7 +8885,7 @@
   },
   {
    "slug": "721-61",
-   "path": "721-61",
+   "path": "7/721-61",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd",
@@ -8906,7 +8906,7 @@
   },
   {
    "slug": "721-62",
-   "path": "721-62",
+   "path": "7/721-62",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone St. Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben",
@@ -8927,7 +8927,7 @@
   },
   {
    "slug": "747-1",
-   "path": "747-1",
+   "path": "7/747-1",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Zuständigkeitsordnung zur Verordnung der Internationalen Schiffahrtskommission über die Schiffahrt auf dem Bodensee vom 13. Januar 1976",
@@ -8948,7 +8948,7 @@
   },
   {
    "slug": "810-16",
-   "path": "810-16",
+   "path": "8/810-16",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz",
@@ -8969,7 +8969,7 @@
   },
   {
    "slug": "811-32",
-   "path": "811-32",
+   "path": "8/811-32",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die hochspezialisierte Medizin",
@@ -8990,7 +8990,7 @@
   },
   {
    "slug": "814-36",
-   "path": "814-36",
+   "path": "8/814-36",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW",
@@ -9011,7 +9011,7 @@
   },
   {
    "slug": "814-37",
-   "path": "814-37",
+   "path": "8/814-37",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Zweckverband Abfallverwertung Bazenheid",
@@ -9032,7 +9032,7 @@
   },
   {
    "slug": "814-042",
-   "path": "814-042",
+   "path": "8/814-042",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Festlegung eines Einzugsgebietes nach Art. 18 TVA und § 10 AbfallG für die Kehrichtverbrennungsanlage Weinfelden",
@@ -9053,7 +9053,7 @@
   },
   {
    "slug": "814-82",
-   "path": "814-82",
+   "path": "8/814-82",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die gemeinsame Koordination Vollzug Chemikalienrecht Ostschweiz und Fürstentum Liechtenstein",
@@ -9074,7 +9074,7 @@
   },
   {
    "slug": "814-311",
-   "path": "814-311",
+   "path": "8/814-311",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss über Beiträge an gemeinsam benützte Abwässerkanäle von Gemeinden",
@@ -9095,7 +9095,7 @@
   },
   {
    "slug": "814-321",
-   "path": "814-321",
+   "path": "8/814-321",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Aachtal",
@@ -9116,7 +9116,7 @@
   },
   {
    "slug": "814-322",
-   "path": "814-322",
+   "path": "8/814-322",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Oberes Murgtal",
@@ -9137,7 +9137,7 @@
   },
   {
    "slug": "814-323",
-   "path": "814-323",
+   "path": "8/814-323",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage",
@@ -9158,7 +9158,7 @@
   },
   {
    "slug": "814-324",
-   "path": "814-324",
+   "path": "8/814-324",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Abwasserverband Thurau",
@@ -9179,7 +9179,7 @@
   },
   {
    "slug": "814-325",
-   "path": "814-325",
+   "path": "8/814-325",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren",
@@ -9200,7 +9200,7 @@
   },
   {
    "slug": "814-331",
-   "path": "814-331",
+   "path": "8/814-331",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone Schaffhausen und Thurgau über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage",
@@ -9221,7 +9221,7 @@
   },
   {
    "slug": "814-342",
-   "path": "814-342",
+   "path": "8/814-342",
    "id": null,
    "eli": null,
    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Oberneunforn sowie die politischen Gemeinden Ossingen und Truttikon",
@@ -9242,7 +9242,7 @@
   },
   {
    "slug": "814-343",
-   "path": "814-343",
+   "path": "8/814-343",
    "id": null,
    "eli": null,
    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Niederneunforn sowie die politische Gemeinde Altikon",
@@ -9263,7 +9263,7 @@
   },
   {
    "slug": "814-344",
-   "path": "814-344",
+   "path": "8/814-344",
    "id": null,
    "eli": null,
    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Abwasserreinigungsanlage durch die Politischen Gemeinden Aadorf, Eschlikon, Bichselsee-Balterswil sowie der Gemeinde Hagenbuch",
@@ -9284,7 +9284,7 @@
   },
   {
    "slug": "831-19",
-   "path": "831-19",
+   "path": "8/831-19",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Leistung von Teilzahlungen an die Beiträge der Gemeinden für die AHV/IV und EL",
@@ -9305,7 +9305,7 @@
   },
   {
    "slug": "831-41",
-   "path": "831-41",
+   "path": "8/831-41",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin",
@@ -9326,7 +9326,7 @@
   },
   {
    "slug": "832-40",
-   "path": "832-40",
+   "path": "8/832-40",
    "id": null,
    "eli": null,
    "title": "Ostschweizer Spitalvereinbarung",
@@ -9347,7 +9347,7 @@
   },
   {
    "slug": "832-60",
-   "path": "832-60",
+   "path": "8/832-60",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
@@ -9368,7 +9368,7 @@
   },
   {
    "slug": "836-3",
-   "path": "836-3",
+   "path": "8/836-3",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung",
@@ -9389,7 +9389,7 @@
   },
   {
    "slug": "837-15",
-   "path": "837-15",
+   "path": "8/837-15",
    "id": null,
    "eli": null,
    "title": "Richtlinien für die Gewährung von Finanzierungshilfen im Sinne von § 15 des Gesetzes über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung",
@@ -9410,7 +9410,7 @@
   },
   {
    "slug": "850-6",
-   "path": "850-6",
+   "path": "8/850-6",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für soziale Einrichtungen",
@@ -9431,7 +9431,7 @@
   },
   {
    "slug": "850-8",
-   "path": "850-8",
+   "path": "8/850-8",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim)",
@@ -9452,7 +9452,7 @@
   },
   {
    "slug": "908-1",
-   "path": "908-1",
+   "path": "9/908-1",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über ein gemeinsames gesamtwirtschaftliches Entwicklungskonzept für die Region Zürcher Berggebiet",
@@ -9473,7 +9473,7 @@
   },
   {
    "slug": "921-141",
-   "path": "921-141",
+   "path": "9/921-141",
    "id": null,
    "eli": null,
    "title": "Forstliche Planungsvorschriften des Departementes für Bau und Umwelt",
@@ -9494,7 +9494,7 @@
   },
   {
    "slug": "922-14",
-   "path": "922-14",
+   "path": "9/922-14",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Zürich und Thurgau über die Ausübung der Jagd im Grenzbereich",
@@ -9515,7 +9515,7 @@
   },
   {
    "slug": "922-15",
-   "path": "922-15",
+   "path": "9/922-15",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich",
@@ -9536,7 +9536,7 @@
   },
   {
    "slug": "922-131",
-   "path": "922-131",
+   "path": "9/922-131",
    "id": null,
    "eli": null,
    "title": "Verfügung des Departementes für Justiz und Sicherheit betreffend Anerkennung gleichwertiger Jägerprüfungen anderer Kantone und des Auslandes",
@@ -9557,7 +9557,7 @@
   },
   {
    "slug": "923-2",
-   "path": "923-2",
+   "path": "9/923-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über die Fischerei in den Grenzgewässern",
@@ -9578,7 +9578,7 @@
   },
   {
    "slug": "935-5",
-   "path": "935-5",
+   "path": "9/935-5",
    "id": null,
    "eli": null,
    "title": "Gesamtschweizerisches Geldspielkonkordat",
@@ -9599,7 +9599,7 @@
   },
   {
    "slug": "935-56",
-   "path": "935-56",
+   "path": "9/935-56",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
@@ -9620,7 +9620,7 @@
   },
   {
    "slug": "946-5",
-   "path": "946-5",
+   "path": "9/946-5",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -9641,7 +9641,7 @@
   },
   {
    "slug": "954-4",
-   "path": "954-4",
+   "path": "9/954-4",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz, Appenzell A. Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke A.G.",
@@ -9662,7 +9662,7 @@
   },
   {
    "slug": "110-2",
-   "path": "110-2",
+   "path": "1/110-2",
    "id": "ABl, Beschluss vom 1831-03-28",
    "eli": null,
    "title": "Übereinkunft zwischen dem Grossherzogtum Baden und dem Kanton Thurgau betreffend die Grenzberichtigung bei Konstanz",
@@ -9683,7 +9683,7 @@
   },
   {
    "slug": "111-2",
-   "path": "111-2",
+   "path": "1/111-2",
    "id": null,
    "eli": null,
    "title": "Beschluss der Regierungs-Kommission betreffend die Bestimmung von Farbe, Wappen und Siegel des Kantons",
@@ -9704,7 +9704,7 @@
   },
   {
    "slug": "132-2",
-   "path": "132-2",
+   "path": "1/132-2",
    "id": "ABl, Beschluss vom 1886-10-29",
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzgemeinde zürcherisch und thurgauisch Wilen",
@@ -9725,7 +9725,7 @@
   },
   {
    "slug": "170-72-ogdv",
-   "path": "170-72-ogdv",
+   "path": "1/170-72-ogdv",
    "id": "ABl 21/2025",
    "eli": null,
    "title": "Open Government Data Verordnung",
@@ -9746,7 +9746,7 @@
   },
   {
    "slug": "171-1-gogr",
-   "path": "171-1-gogr",
+   "path": "1/171-1-gogr",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung des Grossen Rats des Kantons Thurgau",
@@ -9767,7 +9767,7 @@
   },
   {
    "slug": "171-11-2",
-   "path": "171-11-2",
+   "path": "1/171-11-2",
    "id": "ABl 12/2012",
    "eli": null,
    "title": "Beschluss des Grossen Rats über die Entschädigung seiner Mitglieder und der Fraktionen",
@@ -9788,7 +9788,7 @@
   },
   {
    "slug": "172-2-2",
-   "path": "172-2-2",
+   "path": "1/172-2-2",
    "id": "ABl, Beschluss vom 1993-10-08",
    "eli": null,
    "title": "Vereinbarung über die Konferenz der Kantonsregierungen",
@@ -9809,7 +9809,7 @@
   },
   {
    "slug": "176-31-anwt",
-   "path": "176-31-anwt",
+   "path": "1/176-31-anwt",
    "id": null,
    "eli": null,
    "title": "Anwaltstarif in Zivil- und Strafsachen",
@@ -9830,7 +9830,7 @@
   },
   {
    "slug": "187-11-2",
-   "path": "187-11-2",
+   "path": "1/187-11-2",
    "id": "ABl ABl. 51/2001",
    "eli": null,
    "title": "Verfassung der Evangelischen Landeskirche des Kantons Thurgau",
@@ -9851,7 +9851,7 @@
   },
   {
    "slug": "187-12-2",
-   "path": "187-12-2",
+   "path": "1/187-12-2",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau",
@@ -9872,7 +9872,7 @@
   },
   {
    "slug": "187-21-2",
-   "path": "187-21-2",
+   "path": "1/187-21-2",
    "id": "ABl 48/2003",
    "eli": null,
    "title": "Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst",
@@ -9893,7 +9893,7 @@
   },
   {
    "slug": "187-51-2",
-   "path": "187-51-2",
+   "path": "1/187-51-2",
    "id": null,
    "eli": null,
    "title": "Übereinkunft betreffend die kirchliche Besorgung der in Grenzgebieten des Kantons St. Gallen wohnenden Evangelischen, welche für ihre kirchlichen Angelegenheiten einer benachbarten Pfarrgemeinde des Kantons Thurgau zugeteilt werden",
@@ -9914,7 +9914,7 @@
   },
   {
    "slug": "187-53-2",
-   "path": "187-53-2",
+   "path": "1/187-53-2",
    "id": "ABl, Beschluss vom 1918-07-03",
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Schaffhausen und Thurgau betreffend die evangelisch-reformierte Kirchgemeinde Burg bei Stein am Rhein",
@@ -9935,7 +9935,7 @@
   },
   {
    "slug": "187-511-2",
-   "path": "187-511-2",
+   "path": "1/187-511-2",
    "id": "ABl, Beschluss vom 1889-06-14",
    "eli": null,
    "title": "Übereinkunft zwischen dem evangelischen Kirchenrat des Kantons St. Gallen und dem evangelischen Kirchenrat des Kantons Thurgau betreffend Aufhebung der bisherigen kirchlichen Zuteilung der Evangelischen in den politischen Gemeinden Wil und Bronschhofen zu der Gemeinde Sirnach und Einverleibung der evangelischen Einwohner der thurgauischen Ortschaft Rickenbach in die neu zu gründende Kirchgemeinde Wil",
@@ -9956,7 +9956,7 @@
   },
   {
    "slug": "187-512-2",
-   "path": "187-512-2",
+   "path": "1/187-512-2",
    "id": "ABl, Beschluss vom 1890-06-04",
    "eli": null,
    "title": "Nachtrag zur Übereinkunft vom 11./14. Juni 1889 betreffend Zuteilung der evangelischen Einwohner zu Rickenbach und Wilen an die evangelische Kirchgemeinde Wil",
@@ -9977,7 +9977,7 @@
   },
   {
    "slug": "187-520-2",
-   "path": "187-520-2",
+   "path": "1/187-520-2",
    "id": "ABl, Beschluss vom 1846-02-28",
    "eli": null,
    "title": "Übereinkunft zwischen den Ständen Zürich und Thurgau betreffend definitive Regulierung der kirchlichen Verhältnisse der Höfe Renggerschwil, Scheurli und Emmerwies",
@@ -9998,7 +9998,7 @@
   },
   {
    "slug": "187-521-2",
-   "path": "187-521-2",
+   "path": "1/187-521-2",
    "id": "ABl, Beschluss vom 1886-10-23",
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzortschaften zürcherisch und thurgauisch Wilen",
@@ -10019,7 +10019,7 @@
   },
   {
    "slug": "187-522-2",
-   "path": "187-522-2",
+   "path": "1/187-522-2",
    "id": "ABl, Beschluss vom 1974-03-13",
    "eli": null,
    "title": "Vertrag zwischen dem Evangelischen Kirchenrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Bereinigung der Grenzen zwischen der Evangelischen Kirchgemeinde Aadorf-Aawangen und der Evangelisch-reformierten Kirchgemeinde Elgg",
@@ -10040,7 +10040,7 @@
   },
   {
    "slug": "187-523-2",
-   "path": "187-523-2",
+   "path": "1/187-523-2",
    "id": "ABl, Beschluss vom 1926-04-24",
    "eli": null,
    "title": "Vertrag zwischen dem Regierungsrat des Kantons Zürich und dem evangelischen Kirchenrat des Kantons Thurgau über die Kirchenverhältnisse der Höfe Reggtal, Meiersboden und Horn",
@@ -10061,7 +10061,7 @@
   },
   {
    "slug": "187-524-2",
-   "path": "187-524-2",
+   "path": "1/187-524-2",
    "id": "ABl 13/1998",
    "eli": null,
    "title": "Vertrag zwischen dem Evangelischen Kirchenrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Änderung der Grenzverhältnisse zwischen der Evangelischen Kirchgemeinde Dussnang und der Evangelisch-reformierten Kirchgemeinde Sitzberg",
@@ -10082,7 +10082,7 @@
   },
   {
    "slug": "187-525-2",
-   "path": "187-525-2",
+   "path": "1/187-525-2",
    "id": "ABl 33/2017",
    "eli": null,
    "title": "Übereinkunft «Diakonie Schweiz»",
@@ -10103,7 +10103,7 @@
   },
   {
    "slug": "187-531-2",
-   "path": "187-531-2",
+   "path": "1/187-531-2",
    "id": "ABl, Beschluss vom 1918-07-03",
    "eli": null,
    "title": "Ausführungsvertrag zwischen den evangelischen Kirchenräten von Schaffhausen und Thurgau betreffend die evangelische Kirchgemeinde Burg bei Stein am Rhein",
@@ -10124,7 +10124,7 @@
   },
   {
    "slug": "188-11-2",
-   "path": "188-11-2",
+   "path": "1/188-11-2",
    "id": null,
    "eli": null,
    "title": "Übereinkunft zwischen dem Heiligen Stuhl und den Regierungen der Kantone Luzern, Bern, Solothurn und Zug betreffend die Wiederherstellung und neue Umschreibung des Bistums Basel",
@@ -10145,7 +10145,7 @@
   },
   {
    "slug": "188-12-2",
-   "path": "188-12-2",
+   "path": "1/188-12-2",
    "id": "ABl, Beschluss vom 1829-04-11",
    "eli": null,
    "title": "Übereinkunft zwischen dem Heiligen Stuhl und der Regierung des Kantons Thurgau betreffend den Beitritt des hohen Standes Thurgau zum Bistum Basel",
@@ -10166,7 +10166,7 @@
   },
   {
    "slug": "188-13-2",
-   "path": "188-13-2",
+   "path": "1/188-13-2",
    "id": "ABl, Beschluss vom 1828-03-28",
    "eli": null,
    "title": "Übereinkunft zwischen den Ständen Luzern, Bern, Solothurn und Zug betreffend die Organisation des Bistums Basel",
@@ -10187,7 +10187,7 @@
   },
   {
    "slug": "188-21-lkv",
-   "path": "188-21-lkv",
+   "path": "1/188-21-lkv",
    "id": null,
    "eli": null,
    "title": "Verfassung der Katholischen Landeskirche des Kantons Thurgau",
@@ -10208,7 +10208,7 @@
   },
   {
    "slug": "188-24-goks",
-   "path": "188-24-goks",
+   "path": "1/188-24-goks",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung der Katholischen Synode des Kantons Thurgau",
@@ -10229,7 +10229,7 @@
   },
   {
    "slug": "188-31-2",
-   "path": "188-31-2",
+   "path": "1/188-31-2",
    "id": "ABl --",
    "eli": null,
    "title": "Übereinkunft zwischen dem katholischen Administrationsrat des Kantons St. Gallen und dem katholischen Kirchenrat des Kantons Thurgau betreffend die Kollaturverhältnisse in Hagenwil, Sitterdorf und Rickenbach",
@@ -10250,7 +10250,7 @@
   },
   {
    "slug": "188-33-2",
-   "path": "188-33-2",
+   "path": "1/188-33-2",
    "id": "ABl --",
    "eli": null,
    "title": "Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Raach wohnhaften Katholiken",
@@ -10271,7 +10271,7 @@
   },
   {
    "slug": "188-34-2",
-   "path": "188-34-2",
+   "path": "1/188-34-2",
    "id": "ABl 3/1984",
    "eli": null,
    "title": "Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Ruggisberg wohnhaften Katholiken",
@@ -10292,7 +10292,7 @@
   },
   {
    "slug": "188-131-2",
-   "path": "188-131-2",
+   "path": "1/188-131-2",
    "id": "ABl, Beschluss vom 1978-05-02",
    "eli": null,
    "title": "Zusatzvereinbarung zwischen dem Schweizerischen Bundesrat und dem Heiligen Stuhl über die Organisation des Bistums Basel",
@@ -10313,7 +10313,7 @@
   },
   {
    "slug": "211-24-kesv",
-   "path": "211-24-kesv",
+   "path": "2/211-24-kesv",
    "id": "ABl 45/2012",
    "eli": null,
    "title": "Kindes- und Erwachsenenschutzverordnung",
@@ -10334,7 +10334,7 @@
   },
   {
    "slug": "211-435-2",
-   "path": "211-435-2",
+   "path": "2/211-435-2",
    "id": "ABl 08/1927",
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über Grundstücke, die in den beiden Kantonen liegen",
@@ -10355,7 +10355,7 @@
   },
   {
    "slug": "211-436-2",
-   "path": "211-436-2",
+   "path": "2/211-436-2",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Übereinkommen zwischen den Regierungen der Kantone St. Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
@@ -10376,7 +10376,7 @@
   },
   {
    "slug": "218-5-2",
-   "path": "218-5-2",
+   "path": "2/218-5-2",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn",
@@ -10397,7 +10397,7 @@
   },
   {
    "slug": "271-11-zsrv",
-   "path": "271-11-zsrv",
+   "path": "2/271-11-zsrv",
    "id": null,
    "eli": null,
    "title": "Zivil- und Strafrechtspflegeverordnung",
@@ -10418,7 +10418,7 @@
   },
   {
    "slug": "281-31-2",
-   "path": "281-31-2",
+   "path": "2/281-31-2",
    "id": "ABl 51/1825",
    "eli": null,
    "title": "Übereinkunft zwischen der Schweizerischen Eidgenossenschaft und der Krone Württemberg betreffend die Konkursverhältnisse und die gleiche Behandlung der beiderseitigen Staatsangehörigen in Konkursfällen",
@@ -10439,7 +10439,7 @@
   },
   {
    "slug": "281-32-2",
-   "path": "281-32-2",
+   "path": "2/281-32-2",
    "id": "ABl keine Angabe",
    "eli": null,
    "title": "Übereinkunft zwischen den schweizerischen Kantonen Zürich, Bern, Luzern, Unterwalden (ob und nid dem Wald), Freiburg, Solothurn, Basel (Stadt- und Landteil), Schaffhausen, St. Gallen, Graubünden, Aargau, Thurgau, Tessin, Waadt, Wallis, Neuenburg, Genf sowie Appenzell AR und dem Königreich Bayern über gleichmässige Behandlung der gegenseitigen Staatsangehörigen in Konkursfällen",
@@ -10460,7 +10460,7 @@
   },
   {
    "slug": "311-4-viclas-konkordat",
-   "path": "311-4-viclas-konkordat",
+   "path": "3/311-4-viclas-konkordat",
    "id": "ABl 48/2010",
    "eli": null,
    "title": "Interkantonale Vereinbarung (beziehungsweise Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten",
@@ -10481,7 +10481,7 @@
   },
   {
    "slug": "341-1-2",
-   "path": "341-1-2",
+   "path": "3/341-1-2",
    "id": "ABl 35/2005",
    "eli": null,
    "title": "Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen",
@@ -10502,7 +10502,7 @@
   },
   {
    "slug": "411-71-2",
-   "path": "411-71-2",
+   "path": "4/411-71-2",
    "id": "ABl 35/1987",
    "eli": null,
    "title": "Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St. Gallen zum Kanton Thurgau",
@@ -10523,7 +10523,7 @@
   },
   {
    "slug": "411-72-2",
-   "path": "411-72-2",
+   "path": "4/411-72-2",
    "id": "ABl 34/1997",
    "eli": null,
    "title": "Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe",
@@ -10544,7 +10544,7 @@
   },
   {
    "slug": "411-74-2",
-   "path": "411-74-2",
+   "path": "4/411-74-2",
    "id": "ABl 19/2000",
    "eli": null,
    "title": "Rahmenvertrag zwischen dem Kanton Thurgau und dem Kanton Zürich über den kantonsübergreifenden Schulbesuch",
@@ -10565,7 +10565,7 @@
   },
   {
    "slug": "411-75-2",
-   "path": "411-75-2",
+   "path": "4/411-75-2",
    "id": "ABl, Beschluss vom 1970-10-29",
    "eli": null,
    "title": "Konkordat über die Schulkoordination",
@@ -10586,7 +10586,7 @@
   },
   {
    "slug": "412-612-regionales-schulabkommen",
-   "path": "412-612-regionales-schulabkommen",
+   "path": "4/412-612-regionales-schulabkommen",
    "id": "ABl 30/2001",
    "eli": null,
    "title": "Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II",
@@ -10607,7 +10607,7 @@
   },
   {
    "slug": "412-613-berufsfachschulvereinbarung-bfsv",
-   "path": "412-613-berufsfachschulvereinbarung-bfsv",
+   "path": "4/412-613-berufsfachschulvereinbarung-bfsv",
    "id": "ABl 48/2007",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung",
@@ -10628,7 +10628,7 @@
   },
   {
    "slug": "412-615-2",
-   "path": "412-615-2",
+   "path": "4/412-615-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -10649,7 +10649,7 @@
   },
   {
    "slug": "412-618-fhv",
-   "path": "412-618-fhv",
+   "path": "4/412-618-fhv",
    "id": "ABl, Beschluss vom 2003-06-12",
    "eli": null,
    "title": "Interkantonale Fachhochschulvereinbarung ab 2005",
@@ -10670,7 +10670,7 @@
   },
   {
    "slug": "412-620-hfsv",
-   "path": "412-620-hfsv",
+   "path": "4/412-620-hfsv",
    "id": "ABl 52/2013",
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -10691,7 +10691,7 @@
   },
   {
    "slug": "412-633-2",
-   "path": "412-633-2",
+   "path": "4/412-633-2",
    "id": "ABl 19/2020",
    "eli": null,
    "title": "Vereinbarung über die Ost – Ostschweizer Fachhochschule",
@@ -10712,7 +10712,7 @@
   },
   {
    "slug": "412-636-2",
-   "path": "412-636-2",
+   "path": "4/412-636-2",
    "id": "ABl 26/2001",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich",
@@ -10733,7 +10733,7 @@
   },
   {
    "slug": "412-637-ifm",
-   "path": "412-637-ifm",
+   "path": "4/412-637-ifm",
    "id": "ABl 45/1991",
    "eli": null,
    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld",
@@ -10754,7 +10754,7 @@
   },
   {
    "slug": "413-12-2",
-   "path": "413-12-2",
+   "path": "4/413-12-2",
    "id": null,
    "eli": null,
    "title": "Beschluss des Grossen Rates betreffend Standorte der Berufsfach- und Mittelschulen",
@@ -10775,7 +10775,7 @@
   },
   {
    "slug": "413-13-2",
-   "path": "413-13-2",
+   "path": "4/413-13-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil",
@@ -10796,7 +10796,7 @@
   },
   {
    "slug": "413-28-2",
-   "path": "413-28-2",
+   "path": "4/413-28-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene",
@@ -10817,7 +10817,7 @@
   },
   {
    "slug": "414-1-interkantonale-universitatsvereinbarung-iuv",
-   "path": "414-1-interkantonale-universitatsvereinbarung-iuv",
+   "path": "4/414-1-interkantonale-universitatsvereinbarung-iuv",
    "id": "ABl 44/1998",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -10838,7 +10838,7 @@
   },
   {
    "slug": "414-3-hochschulkonkordat",
-   "path": "414-3-hochschulkonkordat",
+   "path": "4/414-3-hochschulkonkordat",
    "id": "ABl 52/2014",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -10859,7 +10859,7 @@
   },
   {
    "slug": "414-243-2",
-   "path": "414-243-2",
+   "path": "4/414-243-2",
    "id": "ABl ABl. 49/2010",
    "eli": null,
    "title": "Disziplinarordnung der Pädagogischen Hochschule Thurgau",
@@ -10880,7 +10880,7 @@
   },
   {
    "slug": "415-11-ssv",
-   "path": "415-11-ssv",
+   "path": "4/415-11-ssv",
    "id": "ABl 21/2012",
    "eli": null,
    "title": "Sportförderungs- und Sportfondsverordnung",
@@ -10901,7 +10901,7 @@
   },
   {
    "slug": "416-12-2",
-   "path": "416-12-2",
+   "path": "4/416-12-2",
    "id": "ABl 46/2010",
    "eli": null,
    "title": "Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -10922,7 +10922,7 @@
   },
   {
    "slug": "416-31-2",
-   "path": "416-31-2",
+   "path": "4/416-31-2",
    "id": "ABl, Beschluss vom 2003-02-20",
    "eli": null,
    "title": "Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte",
@@ -10943,7 +10943,7 @@
   },
   {
    "slug": "416-41-interkantonale-spitalschulvereinbarung-isv",
-   "path": "416-41-interkantonale-spitalschulvereinbarung-isv",
+   "path": "4/416-41-interkantonale-spitalschulvereinbarung-isv",
    "id": "ABl 46/2023",
    "eli": null,
    "title": "Interkantonale Vereinbarung für schulische Angebote in Spitälern",
@@ -10964,7 +10964,7 @@
   },
   {
    "slug": "442-2-2",
-   "path": "442-2-2",
+   "path": "4/442-2-2",
    "id": "ABl 28/2010",
    "eli": null,
    "title": "Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung",
@@ -10985,7 +10985,7 @@
   },
   {
    "slug": "450-65-2",
-   "path": "450-65-2",
+   "path": "4/450-65-2",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Errichtung eines naturwissenschaftlichen Reservates in der Petribucht, Paradies-Schlatt",
@@ -11006,7 +11006,7 @@
   },
   {
    "slug": "512-51-2",
-   "path": "512-51-2",
+   "path": "5/512-51-2",
    "id": "ABl ABl. 31/1992",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend den Vollzug der Verordnung des Bundesrates über die Arbeitsleistung infolge Militärdienstverweigerung",
@@ -11027,7 +11027,7 @@
   },
   {
    "slug": "541-1-2",
-   "path": "541-1-2",
+   "path": "5/541-1-2",
    "id": "ABl 44/2008",
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -11048,7 +11048,7 @@
   },
   {
    "slug": "541-2-2",
-   "path": "541-2-2",
+   "path": "5/541-2-2",
    "id": "ABl 16/2009",
    "eli": null,
    "title": "Verwaltungsvereinbarung zwischen dem Kanton Thurgau und der Schweizerischen Eidgenossenschaft über die Zusammenarbeit zwischen der Kantonspolizei Thurgau und dem Grenzwachtkorps beziehungsweise der Eidgenössischen Zollverwaltung",
@@ -11069,7 +11069,7 @@
   },
   {
    "slug": "552-1-2",
-   "path": "552-1-2",
+   "path": "5/552-1-2",
    "id": "ABl 32/1977",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -11090,7 +11090,7 @@
   },
   {
    "slug": "552-2-2",
-   "path": "552-2-2",
+   "path": "5/552-2-2",
    "id": "ABl, Beschluss vom 1909-06-23",
    "eli": null,
    "title": "Übereinkunft betreffend die Polizeitransporte",
@@ -11111,7 +11111,7 @@
   },
   {
    "slug": "552-3-2",
-   "path": "552-3-2",
+   "path": "5/552-3-2",
    "id": "ABl 33/1976",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N 1 und der N 7",
@@ -11132,7 +11132,7 @@
   },
   {
    "slug": "552-5-ikapol",
-   "path": "552-5-ikapol",
+   "path": "5/552-5-ikapol",
    "id": "ABl 02/2007",
    "eli": null,
    "title": "Vereinbarung über die interkantonalen Polizeieinsätze",
@@ -11153,7 +11153,7 @@
   },
   {
    "slug": "552-6-vhis",
-   "path": "552-6-vhis",
+   "path": "5/552-6-vhis",
    "id": "ABl 38/2024",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz",
@@ -11174,7 +11174,7 @@
   },
   {
    "slug": "552-11-2",
-   "path": "552-11-2",
+   "path": "5/552-11-2",
    "id": "ABl 39/1976",
    "eli": null,
    "title": "Beschluss des Grossen Rates betreffend den Beitritt des Kantons Thurgau zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit",
@@ -11195,7 +11195,7 @@
   },
   {
    "slug": "552-14-2",
-   "path": "552-14-2",
+   "path": "5/552-14-2",
    "id": "ABl, Beschluss vom 2005-04-01",
    "eli": null,
    "title": "Vereinbarung über die Errichtung und den Betrieb einer Ostschweizer Polizeischule in Amriswil",
@@ -11216,7 +11216,7 @@
   },
   {
    "slug": "554-15-2",
-   "path": "554-15-2",
+   "path": "5/554-15-2",
    "id": "ABl 4/2003",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Schaffhausen, St. Gallen und Thurgau sowie der Eidgenössischen Spielbankenkommission über die Zusammenarbeit bei der Verfolgung von Widerhandlungen gegen die eidgenössische Spielbankengesetzgebung",
@@ -11237,7 +11237,7 @@
   },
   {
    "slug": "554-511-gastv",
-   "path": "554-511-gastv",
+   "path": "5/554-511-gastv",
    "id": null,
    "eli": null,
    "title": "Gastgewerbe- und Alkoholhandelsverordnung",
@@ -11258,7 +11258,7 @@
   },
   {
    "slug": "613-3-irv",
-   "path": "613-3-irv",
+   "path": "6/613-3-irv",
    "id": "ABl 51/2006",
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -11279,7 +11279,7 @@
   },
   {
    "slug": "641-81-eschv",
-   "path": "641-81-eschv",
+   "path": "6/641-81-eschv",
    "id": "ABl 49/2012",
    "eli": null,
    "title": "Erbschafts- und Schenkungssteuerverordnung",
@@ -11300,7 +11300,7 @@
   },
   {
    "slug": "671-1-2",
-   "path": "671-1-2",
+   "path": "6/671-1-2",
    "id": "ABl unbekannt",
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -11321,7 +11321,7 @@
   },
   {
    "slug": "672-1-2",
-   "path": "672-1-2",
+   "path": "6/672-1-2",
    "id": "ABl, Beschluss vom 1934-06-12",
    "eli": null,
    "title": "Gegenrechtserklärung mit Deutschland betreffend Steuerbefreiung für Vermächtnisse und Schenkungen",
@@ -11342,7 +11342,7 @@
   },
   {
    "slug": "672-2-2",
-   "path": "672-2-2",
+   "path": "6/672-2-2",
    "id": "ABl, Beschluss vom 1979-10-30",
    "eli": null,
    "title": "Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die steuerliche Behandlung von Zuwendungen zu ausschliesslich uneigennützigen Zwecken",
@@ -11363,7 +11363,7 @@
   },
   {
    "slug": "672-501-2",
-   "path": "672-501-2",
+   "path": "6/672-501-2",
    "id": "ABl, Beschluss vom 1926-05-29",
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer",
@@ -11384,7 +11384,7 @@
   },
   {
    "slug": "672-503-2",
-   "path": "672-503-2",
+   "path": "6/672-503-2",
    "id": "ABl, Beschluss vom 1934-03-13",
    "eli": null,
    "title": "Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Luzern betreffend Befreiung von der Erbschaftssteuer",
@@ -11405,7 +11405,7 @@
   },
   {
    "slug": "672-509-2",
-   "path": "672-509-2",
+   "path": "6/672-509-2",
    "id": "ABl, Beschluss vom 1933-02-14",
    "eli": null,
    "title": "Gegenrechtserklärung zwischen den Regierungsräten der Kantone Thurgau und Zug betreffend Befreiung von der Erbschaftssteuer",
@@ -11426,7 +11426,7 @@
   },
   {
    "slug": "672-514-2",
-   "path": "672-514-2",
+   "path": "6/672-514-2",
    "id": "ABl, Beschluss vom 1931-12-21",
    "eli": null,
    "title": "Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Regierungsrat des Kantons Thurgau betreffend Befreiung von der Erbschafts- oder Schenkungssteuer auf Zuwendungen für gemeinnützige Zwecke",
@@ -11447,7 +11447,7 @@
   },
   {
    "slug": "672-515-2",
-   "path": "672-515-2",
+   "path": "6/672-515-2",
    "id": "ABl, Beschluss vom 1969-05-06",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Thurgau und dem Regierungsrat des Kantons Appenzell A. Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige oder religiöse Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern",
@@ -11468,7 +11468,7 @@
   },
   {
    "slug": "672-518-2",
-   "path": "672-518-2",
+   "path": "6/672-518-2",
    "id": "ABl, Beschluss vom 1958-05-19",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer",
@@ -11489,7 +11489,7 @@
   },
   {
    "slug": "672-522-2",
-   "path": "672-522-2",
+   "path": "6/672-522-2",
    "id": "ABl, Beschluss vom 1968-05-13",
    "eli": null,
    "title": "Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Vaud en matière d'exonération de l'impôt sur les successions et donations",
@@ -11510,7 +11510,7 @@
   },
   {
    "slug": "672-523-2",
-   "path": "672-523-2",
+   "path": "6/672-523-2",
    "id": "ABl, Beschluss vom 1978-08-15",
    "eli": null,
    "title": "Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Wallis betreffend die Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -11531,7 +11531,7 @@
   },
   {
    "slug": "672-524-2",
-   "path": "672-524-2",
+   "path": "6/672-524-2",
    "id": "ABl, Beschluss vom 1971-02-22",
    "eli": null,
    "title": "Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Neuchâtel en matière d'exonération de l'impôt sur les successions et sur les donations",
@@ -11552,7 +11552,7 @@
   },
   {
    "slug": "672-525-2",
-   "path": "672-525-2",
+   "path": "6/672-525-2",
    "id": "ABl, Beschluss vom 1990-03-13",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Thurgau und Solothurn betreffend Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -11573,7 +11573,7 @@
   },
   {
    "slug": "672-526-2",
-   "path": "672-526-2",
+   "path": "6/672-526-2",
    "id": "ABl, Beschluss vom 1994-05-24",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Uri und Thurgau betreffend die Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -11594,7 +11594,7 @@
   },
   {
    "slug": "691-2",
-   "path": "691-2",
+   "path": "6/691-2",
    "id": "ABl, Beschluss vom 1973-11-22",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -11615,7 +11615,7 @@
   },
   {
    "slug": "700-2-ivhb",
-   "path": "700-2-ivhb",
+   "path": "7/700-2-ivhb",
    "id": "ABl 17/2010",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -11636,7 +11636,7 @@
   },
   {
    "slug": "700-4-gvks",
-   "path": "700-4-gvks",
+   "path": "7/700-4-gvks",
    "id": "ABl 44/2022",
    "eli": null,
    "title": "Gesetz über Vereinbarungen zur Milderung finanzieller Härtefälle von raumplanerischen Massnahmen in Kleinsiedlungen",
@@ -11657,7 +11657,7 @@
   },
   {
    "slug": "708-14-2",
-   "path": "708-14-2",
+   "path": "7/708-14-2",
    "id": "ABl 50/2013",
    "eli": null,
    "title": "Staatsvertrag zwischen dem Kanton Zürich und dem Kanton Thurgau über den Zweckverband Feuerwehr Weinland",
@@ -11678,7 +11678,7 @@
   },
   {
    "slug": "720-3-ivob",
-   "path": "720-3-ivob",
+   "path": "7/720-3-ivob",
    "id": "ABl 37/2021",
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -11699,7 +11699,7 @@
   },
   {
    "slug": "720-4-ivob-2001",
-   "path": "720-4-ivob-2001",
+   "path": "7/720-4-ivob-2001",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -11720,7 +11720,7 @@
   },
   {
    "slug": "720-61-2",
-   "path": "720-61-2",
+   "path": "7/720-61-2",
    "id": "ABl 17/1994",
    "eli": null,
    "title": "Gegenrechtserklärungen betreffend öffentliches Beschaffungswesen",
@@ -11741,7 +11741,7 @@
   },
   {
    "slug": "721-21-2",
-   "path": "721-21-2",
+   "path": "7/721-21-2",
    "id": "ABl, Beschluss vom 1891-02-23",
    "eli": null,
    "title": "Übereinkunft betreffend die Korrektion der Goldach bei Horn",
@@ -11762,7 +11762,7 @@
   },
   {
    "slug": "721-61-2",
-   "path": "721-61-2",
+   "path": "7/721-61-2",
    "id": "ABl, Beschluss vom 1974-08-13",
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd",
@@ -11783,7 +11783,7 @@
   },
   {
    "slug": "721-62-2",
-   "path": "721-62-2",
+   "path": "7/721-62-2",
    "id": "ABl, Beschluss vom 1975-02-11",
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone St. Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben",
@@ -11804,7 +11804,7 @@
   },
   {
    "slug": "747-1-2",
-   "path": "747-1-2",
+   "path": "7/747-1-2",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Zuständigkeitsordnung zur Verordnung der Internationalen Schiffahrtskommission über die Schiffahrt auf dem Bodensee vom 13. Januar 1976",
@@ -11825,7 +11825,7 @@
   },
   {
    "slug": "810-16-ekos",
-   "path": "810-16-ekos",
+   "path": "8/810-16-ekos",
    "id": "ABl 21/2016",
    "eli": null,
    "title": "Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz",
@@ -11846,7 +11846,7 @@
   },
   {
    "slug": "811-32-ivhsm",
-   "path": "811-32-ivhsm",
+   "path": "8/811-32-ivhsm",
    "id": "ABl 8/2009",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die hochspezialisierte Medizin",
@@ -11867,7 +11867,7 @@
   },
   {
    "slug": "814-36-2",
-   "path": "814-36-2",
+   "path": "8/814-36-2",
    "id": "ABl 48/1993",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW",
@@ -11888,7 +11888,7 @@
   },
   {
    "slug": "814-37-2",
-   "path": "814-37-2",
+   "path": "8/814-37-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über den Zweckverband Abfallverwertung Bazenheid",
@@ -11909,7 +11909,7 @@
   },
   {
    "slug": "814-042-2",
-   "path": "814-042-2",
+   "path": "8/814-042-2",
    "id": "ABl 13/1996",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Festlegung eines Einzugsgebietes nach Art. 18 TVA und § 10 AbfallG für die Kehrichtverbrennungsanlage Weinfelden",
@@ -11930,7 +11930,7 @@
   },
   {
    "slug": "814-82-2",
-   "path": "814-82-2",
+   "path": "8/814-82-2",
    "id": "ABl 29/2026",
    "eli": null,
    "title": "Vereinbarung über die gemeinsame Koordination Vollzug Chemikalienrecht Ostschweiz und Fürstentum Liechtenstein",
@@ -11951,7 +11951,7 @@
   },
   {
    "slug": "814-311-2",
-   "path": "814-311-2",
+   "path": "8/814-311-2",
    "id": "ABl ABl. 24/1965",
    "eli": null,
    "title": "Regierungsratsbeschluss über Beiträge an gemeinsam benützte Abwässerkanäle von Gemeinden",
@@ -11972,7 +11972,7 @@
   },
   {
    "slug": "814-321-2",
-   "path": "814-321-2",
+   "path": "8/814-321-2",
    "id": "ABl 39/1970",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Aachtal",
@@ -11993,7 +11993,7 @@
   },
   {
    "slug": "814-322-2",
-   "path": "814-322-2",
+   "path": "8/814-322-2",
    "id": "ABl 8/1971",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Oberes Murgtal",
@@ -12014,7 +12014,7 @@
   },
   {
    "slug": "814-323-2",
-   "path": "814-323-2",
+   "path": "8/814-323-2",
    "id": "ABl, Beschluss vom 1967-01-17",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage",
@@ -12035,7 +12035,7 @@
   },
   {
    "slug": "814-324-2",
-   "path": "814-324-2",
+   "path": "8/814-324-2",
    "id": "ABl, Beschluss vom 1970-06-15",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Abwasserverband Thurau",
@@ -12056,7 +12056,7 @@
   },
   {
    "slug": "814-325-2",
-   "path": "814-325-2",
+   "path": "8/814-325-2",
    "id": "ABl 22/1979",
    "eli": null,
    "title": "Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren",
@@ -12077,7 +12077,7 @@
   },
   {
    "slug": "814-331-2",
-   "path": "814-331-2",
+   "path": "8/814-331-2",
    "id": "ABl, Beschluss vom 1969-08-12",
    "eli": null,
    "title": "Vertrag zwischen den Regierungen der Kantone Schaffhausen und Thurgau über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage",
@@ -12098,7 +12098,7 @@
   },
   {
    "slug": "814-342-2",
-   "path": "814-342-2",
+   "path": "8/814-342-2",
    "id": "ABl 35/1974",
    "eli": null,
    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Oberneunforn sowie die politischen Gemeinden Ossingen und Truttikon",
@@ -12119,7 +12119,7 @@
   },
   {
    "slug": "814-343-2",
-   "path": "814-343-2",
+   "path": "8/814-343-2",
    "id": "ABl 34/1978",
    "eli": null,
    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Niederneunforn sowie die politische Gemeinde Altikon",
@@ -12140,7 +12140,7 @@
   },
   {
    "slug": "814-344-2",
-   "path": "814-344-2",
+   "path": "8/814-344-2",
    "id": "ABl 9/1999",
    "eli": null,
    "title": "Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Abwasserreinigungsanlage durch die Politischen Gemeinden Aadorf, Eschlikon, Bichselsee-Balterswil sowie der Gemeinde Hagenbuch",
@@ -12161,7 +12161,7 @@
   },
   {
    "slug": "831-19-2",
-   "path": "831-19-2",
+   "path": "8/831-19-2",
    "id": "ABl 52/1971",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die Leistung von Teilzahlungen an die Beiträge der Gemeinden für die AHV/IV und EL",
@@ -12182,7 +12182,7 @@
   },
   {
    "slug": "831-41-ivbsa",
-   "path": "831-41-ivbsa",
+   "path": "8/831-41-ivbsa",
    "id": "ABl 9/2007",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin",
@@ -12203,7 +12203,7 @@
   },
   {
    "slug": "832-40-2",
-   "path": "832-40-2",
+   "path": "8/832-40-2",
    "id": "ABl 43/2011",
    "eli": null,
    "title": "Ostschweizer Spitalvereinbarung",
@@ -12224,7 +12224,7 @@
   },
   {
    "slug": "832-60-weiterbildungsfinanzierungsvereinbarung-wfv",
-   "path": "832-60-weiterbildungsfinanzierungsvereinbarung-wfv",
+   "path": "8/832-60-weiterbildungsfinanzierungsvereinbarung-wfv",
    "id": "ABl 50/2022",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
@@ -12245,7 +12245,7 @@
   },
   {
    "slug": "836-3-2",
-   "path": "836-3-2",
+   "path": "8/836-3-2",
    "id": "ABl 16/1964",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung",
@@ -12266,7 +12266,7 @@
   },
   {
    "slug": "850-6-ivse",
-   "path": "850-6-ivse",
+   "path": "8/850-6-ivse",
    "id": "ABl 16/2007",
    "eli": null,
    "title": "Interkantonale Vereinbarung für soziale Einrichtungen",
@@ -12287,7 +12287,7 @@
   },
   {
    "slug": "850-8-2",
-   "path": "850-8-2",
+   "path": "8/850-8-2",
    "id": "ABl 9/1982",
    "eli": null,
    "title": "Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim)",
@@ -12308,7 +12308,7 @@
   },
   {
    "slug": "908-1-2",
-   "path": "908-1-2",
+   "path": "9/908-1-2",
    "id": "ABl, Beschluss vom 1977-06-30",
    "eli": null,
    "title": "Vereinbarung über ein gemeinsames gesamtwirtschaftliches Entwicklungskonzept für die Region Zürcher Berggebiet",
@@ -12329,7 +12329,7 @@
   },
   {
    "slug": "921-141-2",
-   "path": "921-141-2",
+   "path": "9/921-141-2",
    "id": "ABl 8/2005",
    "eli": null,
    "title": "Forstliche Planungsvorschriften des Departementes für Bau und Umwelt",
@@ -12350,7 +12350,7 @@
   },
   {
    "slug": "922-14-2",
-   "path": "922-14-2",
+   "path": "9/922-14-2",
    "id": "ABl 16/1978",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Zürich und Thurgau über die Ausübung der Jagd im Grenzbereich",
@@ -12371,7 +12371,7 @@
   },
   {
    "slug": "922-15-2",
-   "path": "922-15-2",
+   "path": "9/922-15-2",
    "id": "ABl 16/1978",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich",
@@ -12392,7 +12392,7 @@
   },
   {
    "slug": "922-131-2",
-   "path": "922-131-2",
+   "path": "9/922-131-2",
    "id": null,
    "eli": null,
    "title": "Verfügung des Departementes für Justiz und Sicherheit betreffend Anerkennung gleichwertiger Jägerprüfungen anderer Kantone und des Auslandes",
@@ -12413,7 +12413,7 @@
   },
   {
    "slug": "923-2-2",
-   "path": "923-2-2",
+   "path": "9/923-2-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über die Fischerei in den Grenzgewässern",
@@ -12434,7 +12434,7 @@
   },
   {
    "slug": "935-5-gsk",
-   "path": "935-5-gsk",
+   "path": "9/935-5-gsk",
    "id": "ABl 28/2020",
    "eli": null,
    "title": "Gesamtschweizerisches Geldspielkonkordat",
@@ -12455,7 +12455,7 @@
   },
   {
    "slug": "935-56-ikv-2020",
-   "path": "935-56-ikv-2020",
+   "path": "9/935-56-ikv-2020",
    "id": "ABl 44/2020",
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
@@ -12476,7 +12476,7 @@
   },
   {
    "slug": "946-5-ivth",
-   "path": "946-5-ivth",
+   "path": "9/946-5-ivth",
    "id": "ABl 48/2002",
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -12497,7 +12497,7 @@
   },
   {
    "slug": "954-4-2",
-   "path": "954-4-2",
+   "path": "9/954-4-2",
    "id": "ABl, Beschluss vom 1914-04-22",
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz, Appenzell A. Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke A.G.",
